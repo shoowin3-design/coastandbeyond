@@ -1,0 +1,61 @@
+# ASSET CREDITS — Coast & Beyond (site 3)
+
+Every photograph in `images/` is a real photograph of a real place, downloaded from Wikimedia Commons at full resolution and converted to WebP (long edge 1400–1800 px, quality 74–82) for the web. **No AI-generated images, no watermarked images, no stock photos of unrelated places, no close-up faces of identifiable people.**
+
+Licences are commercial-use-friendly: CC0 / public domain (no attribution required), CC BY / CC BY-SA (attribution + licence link given in every caption and below), and Korea's KOGL (공공누리) Type 1 for the Jeju provincial government bus photo (attribution, commercial use permitted).
+
+- CC BY-SA images are used unmodified apart from resizing/re-encoding to WebP; the adapted files remain under the same CC BY-SA licence.
+- Captions on every page carry a short form of the credit (photographer / Wikimedia Commons, licence). This file is the full record.
+- Compiled 24 December 2026.
+
+| File | Dimensions | Size | Photographer / author | Source page | Licence | Used on |
+| --- | --- | --- | --- | --- | --- | --- |
+| `gwangalli-bridge-night.webp` | 1800 × 1075 | 192 KB | lumoplank | [Gwangan Bridge and Gwangalli Beach - Gwangalli2721.jpg](https://commons.wikimedia.org/wiki/File:Gwangan_Bridge_and_Gwangalli_Beach_-_Gwangalli2721.jpg) | CC0 | Homepage hero |
+| `haeundae-beach-lct.webp` | 1800 × 1146 | 140 KB | Brit in Seoul | [Haeundae Beach May 2024.jpg](https://commons.wikimedia.org/wiki/File:Haeundae_Beach_May_2024.jpg) | CC BY-SA 4.0 | Homepage card · Busan guide cover |
+| `seongsan-ilchulbong-aerial.webp` | 1400 × 912 | 101 KB | Korea.net / Korean Culture and Information Service | [Seongsan Ilchulbong from the air.jpg](https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_from_the_air.jpg) | CC BY-SA 2.0 | Homepage card · Jeju guide cover |
+| `haedong-yonggungsa-seaside.webp` | 1500 × 1001 | 235 KB | David Lee from Redmond, WA, USA | [Busan (53853421167).jpg](https://commons.wikimedia.org/wiki/File:Busan_(53853421167).jpg) | CC BY 2.0 | Homepage Editor’s pick |
+| `haedong-yonggungsa-gate.webp` | 1400 × 933 | 239 KB | Mobius6 | [Haedong Yonggungsa Temple 20200522 010.jpg](https://commons.wikimedia.org/wiki/File:Haedong_Yonggungsa_Temple_20200522_010.jpg) | CC BY-SA 4.0 | Busan guide — Day 1 (Haedong Yonggungsa) |
+| `ktx-busan-station.webp` | 1600 × 1067 | 131 KB | Asacyan | [KORAIL Busan 04.jpg](https://commons.wikimedia.org/wiki/File:KORAIL_Busan_04.jpg) | CC BY-SA 3.0 | Busan guide — Getting there (KTX) |
+| `busan-station-sign.webp` | 1600 × 980 | 113 KB | Mobius6 | [Busan Station 20200523 001.jpg](https://commons.wikimedia.org/wiki/File:Busan_Station_20200523_001.jpg) | CC BY-SA 4.0 | Busan guide — Where to stay (Busan Station) |
+| `busan-metro-platform.webp` | 1600 × 1200 | 188 KB | LERK (talk · contribs) | [Busan-subway-113-Busan-station-platform.jpg](https://commons.wikimedia.org/wiki/File:Busan-subway-113-Busan-station-platform.jpg) | CC BY 3.0 | Busan guide — Metro, buses & T-money |
+| `haeundae-beach-umbrellas.webp` | 1600 × 925 | 174 KB | StephNurnberg | [Haeundae Beach in Busan.jpg](https://commons.wikimedia.org/wiki/File:Haeundae_Beach_in_Busan.jpg) | CC BY 2.0 | Busan guide — Day 1 (Haeundae Beach) |
+| `gamcheon-village-colour.webp` | 1500 × 938 | 213 KB | Basile Morin | [Colorful houses in Gamcheon Culture Village at sunset in Busan South Korea.jpg](https://commons.wikimedia.org/wiki/File:Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg) | CC BY-SA 4.0 | Busan guide — Day 2 (Gamcheon) |
+| `jagalchi-market-interior.webp` | 1600 × 1067 | 220 KB | Photographer: Mosbatho | [Jagalchi Market Busan Cooperative Fish Market, 2019.jpg](https://commons.wikimedia.org/wiki/File:Jagalchi_Market_Busan_Cooperative_Fish_Market,_2019.jpg) | CC BY 4.0 | Busan guide — Day 2 (Jagalchi Market) |
+| `gwangalli-beach-day.webp` | 1600 × 901 | 154 KB | Masterhatch | [Gwangalli Beach and Gwangan Bridge Busan.jpg](https://commons.wikimedia.org/wiki/File:Gwangalli_Beach_and_Gwangan_Bridge_Busan.jpg) | CC BY-SA 4.0 | Busan guide — Day 2 (Gwangalli) |
+| `oryukdo-skywalk.webp` | 1600 × 1200 | 181 KB | Choi2451 | [Oryukdo Skywalk in Busan, South Korea.jpg](https://commons.wikimedia.org/wiki/File:Oryukdo_Skywalk_in_Busan,_South_Korea.jpg) | CC0 | Busan guide — Day 3 (Oryukdo Skywalk) |
+| `beomeosa-temple.webp` | 1400 × 821 | 203 KB | Basile Morin | [Front exterior view of Beomeosa temple with stairs and blue sky in Busan South Korea.jpg](https://commons.wikimedia.org/wiki/File:Front_exterior_view_of_Beomeosa_temple_with_stairs_and_blue_sky_in_Busan_South_Korea.jpg) | CC BY-SA 4.0 | Busan guide — Day 3 (Beomeosa) |
+| `jeju-city-bus.webp` | 1600 × 1067 | 183 KB | 제주특별자치도청 대중교통과 | [Island Bus Stop and Double-door Bus in Jeju City Korea.jpg](https://commons.wikimedia.org/wiki/File:Island_Bus_Stop_and_Double-door_Bus_in_Jeju_City_Korea.jpg) | KOGL Type 1 | Jeju guide — The bus network |
+| `jeju-city-tour-bus.webp` | 1600 × 1067 | 198 KB | km30192002 | [Jeju City Tour 제주79사1111 Volvo B8RLE with DAJI bodywork.jpg](https://commons.wikimedia.org/wiki/File:Jeju_City_Tour_%EC%A0%9C%EC%A3%BC79%EC%82%AC1111_Volvo_B8RLE_with_DAJI_bodywork.jpg) | CC BY 4.0 | Jeju guide — The bus network |
+| `hallasan-baengnokdam.webp` | 1600 × 1067 | 176 KB | Sadopaul | [Baengnokdam (2025-01) 3.jpg](https://commons.wikimedia.org/wiki/File:Baengnokdam_(2025-01)_3.jpg) | CC BY 4.0 | Jeju guide — Three car-free days (Hallasan) |
+| `hyeopjae-beach.webp` | 1600 × 1063 | 82 KB | Lcarrion88 | [Hyeopjae Beach Scenery.jpg](https://commons.wikimedia.org/wiki/File:Hyeopjae_Beach_Scenery.jpg) | CC BY-SA 4.0 | Jeju guide — Three car-free days (Hyeopjae) |
+| `hamdeok-beach.webp` | 1600 × 1200 | 233 KB | Hong Da Hyeon | [Hamdeok Beach.jpg](https://commons.wikimedia.org/wiki/File:Hamdeok_Beach.jpg) | CC0 | Jeju guide — Three car-free days (Hamdeok) |
+| `seogwipo-harbour.webp` | 1600 × 1068 | 212 KB | SpaceFox | [Le port de Seogwipo, Corée du Sud.jpg](https://commons.wikimedia.org/wiki/File:Le_port_de_Seogwipo,_Cor%C3%A9e_du_Sud.jpg) | CC BY 4.0 | Jeju guide — Taxis |
+| `yongmeori-haenyeo.webp` | 1400 × 1093 | 208 KB | Sadopaul | [Haenyeos at Yongmeori Beach (2025-01) 2.jpg](https://commons.wikimedia.org/wiki/File:Haenyeos_at_Yongmeori_Beach_(2025-01)_2.jpg) | CC BY 4.0 | Jeju guide — Tours, trails & haenyeo |
+| `jeju-stone-wall-house.webp` | 1400 × 1050 | 360 KB | Sgroey | [Jeju Volcanic rock fence and home in Jeju.jpg](https://commons.wikimedia.org/wiki/File:Jeju_Volcanic_rock_fence_and_home_in_Jeju.jpg) | CC BY-SA 4.0 | Jeju guide — Renting a car |
+| `jusangjeolli-cliff.webp` | 1400 × 790 | 242 KB | Bernard Gagnon | [Daepo Jusangjeolli Cliff 01.jpg](https://commons.wikimedia.org/wiki/File:Daepo_Jusangjeolli_Cliff_01.jpg) | CC0 | Jeju guide — Three car-free days (Jusangjeolli) |
+| `jeju-olle-trail.webp` | 1400 × 934 | 155 KB | Jeju Olle Foundation | [Jejuolle Route 14-1.jpg](https://commons.wikimedia.org/wiki/File:Jejuolle_Route_14-1.jpg) | CC BY-SA 4.0 | Jeju guide — Driving on Jeju (Olle Trail) |
+| `jeju-sea-stack.webp` | 1500 × 1200 | 213 KB | David Lee from Redmond, WA, USA | [Jeju Island (53853400712).jpg](https://commons.wikimedia.org/wiki/File:Jeju_Island_(53853400712).jpg) | CC BY 2.0 | Jeju guide — The short answer |
+
+## Licence links
+
+- CC0 1.0 Universal — https://creativecommons.org/publicdomain/zero/1.0/
+- CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
+- CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+- CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- KOGL (공공누리) Type 1 — https://www.kogl.or.kr/info/license.do
+
+## Summary by licence
+
+- CC BY-SA 4.0: 9 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail.
+- CC BY 4.0: 5 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo.
+- CC0: 4 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff.
+- CC BY 2.0: 3 image(s) — haedong-yonggungsa-seaside, haeundae-beach-umbrellas, jeju-sea-stack.
+- CC BY 3.0: 1 image(s) — busan-metro-platform.
+- CC BY-SA 2.0: 1 image(s) — seongsan-ilchulbong-aerial.
+- CC BY-SA 3.0: 1 image(s) — ktx-busan-station.
+- KOGL Type 1: 1 image(s) — jeju-city-bus.
+
+> Note: the counts above are a convenience summary — the table is authoritative.
