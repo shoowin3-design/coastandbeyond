@@ -35,6 +35,14 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 | `jusangjeolli-cliff.webp` | 1400 × 790 | 242 KB | Bernard Gagnon | [Daepo Jusangjeolli Cliff 01.jpg](https://commons.wikimedia.org/wiki/File:Daepo_Jusangjeolli_Cliff_01.jpg) | CC0 | Jeju guide — Three car-free days (Jusangjeolli) |
 | `jeju-olle-trail.webp` | 1400 × 934 | 155 KB | Jeju Olle Foundation | [Jejuolle Route 14-1.jpg](https://commons.wikimedia.org/wiki/File:Jejuolle_Route_14-1.jpg) | CC BY-SA 4.0 | Jeju guide — Driving on Jeju (Olle Trail) |
 | `jeju-sea-stack.webp` | 1500 × 1200 | 213 KB | David Lee from Redmond, WA, USA | [Jeju Island (53853400712).jpg](https://commons.wikimedia.org/wiki/File:Jeju_Island_(53853400712).jpg) | CC BY 2.0 | Jeju guide — The short answer |
+| `gyeongpo-beach-gangneung.webp` | 1500 × 1125 | 204 KB | Christophe95 | [Gyeongpo Beach 1.jpg](https://commons.wikimedia.org/wiki/File:Gyeongpo_Beach_1.jpg) | CC BY-SA 4.0 | Homepage card · Gangneung guide cover |
+| `ktx-eum-jeongdongjin-station.webp` | 1600 × 946 | 212 KB | Rsa | [KTX-Eum 517 Jeongdongjin Station 20230430.jpg](https://commons.wikimedia.org/wiki/File:KTX-Eum_517_Jeongdongjin_Station_20230430.jpg) | CC BY-SA 3.0 | Gangneung guide — Getting there (KTX-Eum) |
+| `gyeongpodae-pavilion.webp` | 1500 × 1125 | 326 KB | Christophe95 | [Gyeongpodae.jpg](https://commons.wikimedia.org/wiki/File:Gyeongpodae.jpg) | CC BY-SA 4.0 | Gangneung guide — Gyeongpo |
+| `ojukheon-gangneung.webp` | 1500 × 1101 | 342 KB | Mobius6 | [Ojukheon 20220501 022.jpg](https://commons.wikimedia.org/wiki/File:Ojukheon_20220501_022.jpg) | CC BY-SA 4.0 | Gangneung guide — Ojukheon |
+| `anmok-beach-gangneung.webp` | 1600 × 900 | 125 KB | Choi2451 | [Anmok beach on September 7th, 2017.jpg](https://commons.wikimedia.org/wiki/File:Anmok_beach_on_September_7th,_2017.jpg) | CC BY-SA 3.0 | Gangneung guide — Anmok Coffee Street |
+| `jumunjin-fish-market.webp` | 1500 × 1147 | 138 KB | Mobius6 | [Jumunjin Fish Market 20220501 001.jpg](https://commons.wikimedia.org/wiki/File:Jumunjin_Fish_Market_20220501_001.jpg) | CC BY-SA 4.0 | Gangneung guide — Jumunjin |
+| `jeongdongjin-station.webp` | 1600 × 1067 | 146 KB | 최광모 | [Jeongdongjin Station 1.jpg](https://commons.wikimedia.org/wiki/File:Jeongdongjin_Station_1.jpg) | CC0 | Gangneung guide — Jeongdongjin |
+| `chodang-sundubu.webp` | 1500 × 900 | 75 KB | Korea.net / Korean Culture and Information Service (Official Photographer: Jeon Han) | [Chodang Sundubu 04 (33422779322).jpg](https://commons.wikimedia.org/wiki/File:Chodang_Sundubu_04_(33422779322).jpg) | CC BY-SA 2.0 | Gangneung guide — Chodang Sundubu |
 
 ## Licence links
 
@@ -49,13 +57,13 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 ## Summary by licence
 
-- CC BY-SA 4.0: 9 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail.
+- CC BY-SA 4.0: 13 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market.
 - CC BY 4.0: 5 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo.
-- CC0: 4 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff.
+- CC0: 5 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station.
 - CC BY 2.0: 3 image(s) — haedong-yonggungsa-seaside, haeundae-beach-umbrellas, jeju-sea-stack.
 - CC BY 3.0: 1 image(s) — busan-metro-platform.
-- CC BY-SA 2.0: 1 image(s) — seongsan-ilchulbong-aerial.
-- CC BY-SA 3.0: 1 image(s) — ktx-busan-station.
+- CC BY-SA 2.0: 2 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu.
+- CC BY-SA 3.0: 3 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung.
 - KOGL Type 1: 1 image(s) — jeju-city-bus.
 
 > Note: the counts above are a convenience summary — the table is authoritative.

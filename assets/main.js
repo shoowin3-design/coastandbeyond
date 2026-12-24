@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'gangneung-east-coast-guide.html',
+      category: 'coast',
+      categoryLabel: 'Coast & Islands',
+      kicker: 'Gangneung · East coast',
+      title: 'Gangneung & the East Coast from Seoul: KTX-Eum, Beaches, Anmok Coffee Street & Jeongdongjin',
+      shortTitle: 'Gangneung & the east coast from Seoul',
+      excerpt: 'A 2026 guide to Gangneung and Korea’s east coast — KTX-Eum fares and times, the city buses to Gyeongpo, Anmok, Jumunjin and Jeongdongjin, sunrise tips and a day-trip versus one-night plan with costs.',
+      image: 'images/gyeongpo-beach-gangneung.webp',
+      imageAlt: 'Gyeongpo Beach in Gangneung with shallow waves over dark rocks under a clear blue sky',
+      date: '2026-12-24T13:00:00+09:00',
+      displayDate: '24 December 2026',
+      readTime: '16 min read'
+    },
+    {
       slug: 'busan-3-day-first-timer-itinerary.html',
       category: 'itineraries',
       categoryLabel: 'Itineraries',

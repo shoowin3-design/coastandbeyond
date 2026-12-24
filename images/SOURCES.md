@@ -1,6 +1,6 @@
 # Image sources — Coast & Beyond
 
-The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 25 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, and one Jeju provincial government photo under KOGL Type 1). No AI imagery, no watermarks, no close-up faces.
+The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 33 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, and one Jeju provincial government photo under KOGL Type 1). No AI imagery, no watermarks, no close-up faces.
 
 | File | Photographer | Licence | Source |
 | --- | --- | --- | --- |
@@ -30,3 +30,11 @@ The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). Al
 | `jusangjeolli-cliff.webp` | <a href="//commons.wikimedia.org/wiki/User:Bgag" title="User:Bgag">Bernard Gagnon</a> | CC0 | [Daepo Jusangjeolli Cliff 01.jpg](https://commons.wikimedia.org/wiki/File:Daepo_Jusangjeolli_Cliff_01.jpg) |
 | `jeju-olle-trail.webp` | Jeju Olle Foundation | CC BY-SA 4.0 | [Jejuolle Route 14-1.jpg](https://commons.wikimedia.org/wiki/File:Jejuolle_Route_14-1.jpg) |
 | `jeju-sea-stack.webp` | <a rel="nofollow" class="external text" href="https://www.flickr.com/people/46192164@N06">David Lee</a> from Redmond, WA, USA | CC BY 2.0 | [Jeju Island (53853400712).jpg](https://commons.wikimedia.org/wiki/File:Jeju_Island_(53853400712).jpg) |
+| `gyeongpo-beach-gangneung.webp` | Christophe95 | CC BY-SA 4.0 | [Gyeongpo Beach 1.jpg](https://commons.wikimedia.org/wiki/File:Gyeongpo_Beach_1.jpg) |
+| `ktx-eum-jeongdongjin-station.webp` | Rsa | CC BY-SA 3.0 | [KTX-Eum 517 Jeongdongjin Station 20230430.jpg](https://commons.wikimedia.org/wiki/File:KTX-Eum_517_Jeongdongjin_Station_20230430.jpg) |
+| `gyeongpodae-pavilion.webp` | Christophe95 | CC BY-SA 4.0 | [Gyeongpodae.jpg](https://commons.wikimedia.org/wiki/File:Gyeongpodae.jpg) |
+| `ojukheon-gangneung.webp` | Mobius6 | CC BY-SA 4.0 | [Ojukheon 20220501 022.jpg](https://commons.wikimedia.org/wiki/File:Ojukheon_20220501_022.jpg) |
+| `anmok-beach-gangneung.webp` | Choi2451 | CC BY-SA 3.0 | [Anmok beach on September 7th, 2017.jpg](https://commons.wikimedia.org/wiki/File:Anmok_beach_on_September_7th,_2017.jpg) |
+| `jumunjin-fish-market.webp` | Mobius6 | CC BY-SA 4.0 | [Jumunjin Fish Market 20220501 001.jpg](https://commons.wikimedia.org/wiki/File:Jumunjin_Fish_Market_20220501_001.jpg) |
+| `jeongdongjin-station.webp` | 최광모 | CC0 | [Jeongdongjin Station 1.jpg](https://commons.wikimedia.org/wiki/File:Jeongdongjin_Station_1.jpg) |
+| `chodang-sundubu.webp` | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 | [Chodang Sundubu 04 (33422779322).jpg](https://commons.wikimedia.org/wiki/File:Chodang_Sundubu_04_(33422779322).jpg) |
