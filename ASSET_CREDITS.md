@@ -6,7 +6,7 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 - CC BY-SA images are used unmodified apart from resizing/re-encoding to WebP; the adapted files remain under the same CC BY-SA licence.
 - Captions on every page carry a short form of the credit (photographer / Wikimedia Commons, licence). This file is the full record.
-- Compiled 24 December 2026.
+- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju).
 
 | File | Dimensions | Size | Photographer / author | Source page | Licence | Used on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -43,6 +43,14 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 | `jumunjin-fish-market.webp` | 1500 × 1147 | 138 KB | Mobius6 | [Jumunjin Fish Market 20220501 001.jpg](https://commons.wikimedia.org/wiki/File:Jumunjin_Fish_Market_20220501_001.jpg) | CC BY-SA 4.0 | Gangneung guide — Jumunjin |
 | `jeongdongjin-station.webp` | 1600 × 1067 | 146 KB | 최광모 | [Jeongdongjin Station 1.jpg](https://commons.wikimedia.org/wiki/File:Jeongdongjin_Station_1.jpg) | CC0 | Gangneung guide — Jeongdongjin |
 | `chodang-sundubu.webp` | 1500 × 900 | 75 KB | Korea.net / Korean Culture and Information Service (Official Photographer: Jeon Han) | [Chodang Sundubu 04 (33422779322).jpg](https://commons.wikimedia.org/wiki/File:Chodang_Sundubu_04_(33422779322).jpg) | CC BY-SA 2.0 | Gangneung guide — Chodang Sundubu |
+| `bulguksa-temple-gate.webp` | 1600 × 900 | 396 KB | Basile Morin | [Bulguksa temple entrance gate stairs flower bed and blue sky in Gyeongju South Korea.jpg](https://commons.wikimedia.org/wiki/File:Bulguksa_temple_entrance_gate_stairs_flower_bed_and_blue_sky_in_Gyeongju_South_Korea.jpg) | CC BY-SA 4.0 | Homepage card · Gyeongju guide cover |
+| `seokguram-buddha.webp` | 1600 × 1046 | 212 KB | Cultural Heritage Administration | [Front view of Buddha at Seokguram.jpg](https://commons.wikimedia.org/wiki/File:Front_view_of_Buddha_at_Seokguram.jpg) | KOGL Type 1 | Gyeongju guide — Seokguram |
+| `cheomseongdae-observatory.webp` | 1600 × 819 | 175 KB | Basile Morin | [Cheomseongdae Observatory under blue sky in Gyeongju South Korea.jpg](https://commons.wikimedia.org/wiki/File:Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg) | CC BY-SA 4.0 | Gyeongju guide — Cheomseongdae |
+| `donggung-wolji-night.webp` | 1600 × 1067 | 198 KB | Basile Morin | [Water reflection of Donggung Palace in Wolji Pond at blue hour in Gyeongju South Korea.jpg](https://commons.wikimedia.org/wiki/File:Water_reflection_of_Donggung_Palace_in_Wolji_Pond_at_blue_hour_in_Gyeongju_South_Korea.jpg) | CC BY-SA 4.0 | Gyeongju guide — Donggung & Wolji |
+| `daereungwon-tumuli-sunset.webp` | 1600 × 1000 | 184 KB | Basile Morin | [Trees surrounded by grassy tumuli at sunset in Daereungwon Tomb Complex of Gyeongju in South Korea.jpg](https://commons.wikimedia.org/wiki/File:Trees_surrounded_by_grassy_tumuli_at_sunset_in_Daereungwon_Tomb_Complex_of_Gyeongju_in_South_Korea.jpg) | CC BY-SA 4.0 | Gyeongju guide — Daereungwon |
+| `woljeonggyo-bridge-night.webp` | 1600 × 800 | 151 KB | Basile Morin | [Illuminated Woljeonggyo Bridge at blue hour in Gyeongju South Korea.jpg](https://commons.wikimedia.org/wiki/File:Illuminated_Woljeonggyo_Bridge_at_blue_hour_in_Gyeongju_South_Korea.jpg) | CC BY-SA 4.0 | Gyeongju guide — Woljeonggyo |
+| `hwangnidan-gil-street.webp` | 1600 × 1200 | 332 KB | Seefooddiet | [Hwangnidan-gil 02.jpg](https://commons.wikimedia.org/wiki/File:Hwangnidan-gil_02.jpg) | CC BY-SA 4.0 | Gyeongju guide — Hwangnidan-gil |
+| `gyeongju-national-museum.webp` | 1600 × 1242 | 228 KB | Christophe95 | [Gyeongju National Museum in 2018.jpg](https://commons.wikimedia.org/wiki/File:Gyeongju_National_Museum_in_2018.jpg) | CC BY-SA 4.0 | Gyeongju guide — National Museum |
 
 ## Licence links
 
@@ -57,13 +65,13 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 ## Summary by licence
 
-- CC BY-SA 4.0: 13 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market.
+- CC BY-SA 4.0: 20 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum.
 - CC BY 4.0: 5 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo.
 - CC0: 5 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station.
 - CC BY 2.0: 3 image(s) — haedong-yonggungsa-seaside, haeundae-beach-umbrellas, jeju-sea-stack.
 - CC BY 3.0: 1 image(s) — busan-metro-platform.
 - CC BY-SA 2.0: 2 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu.
 - CC BY-SA 3.0: 3 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung.
-- KOGL Type 1: 1 image(s) — jeju-city-bus.
+- KOGL Type 1: 2 image(s) — jeju-city-bus, seokguram-buddha.
 
 > Note: the counts above are a convenience summary — the table is authoritative.

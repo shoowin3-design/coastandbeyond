@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'gyeongju-ancient-capital-guide.html',
+      category: 'culture',
+      categoryLabel: 'Culture & Food',
+      kicker: 'Gyeongju · Silla capital',
+      title: 'Gyeongju Guide: Bulguksa, Seokguram, Donggung & Wolji and Hwangnidan-gil',
+      shortTitle: 'Gyeongju: Bulguksa, Wolji and Hwangnidan-gil',
+      excerpt: 'A 2026 guide to Gyeongju — KTX fares and stations from Seoul and Busan, the city buses to Bulguksa and Seokguram, hours and fees for Daereungwon, Cheomseongdae and Donggung & Wolji, and a day-trip versus one-night plan.',
+      image: 'images/bulguksa-temple-gate.webp',
+      imageAlt: 'The stone stairway and painted gate of Bulguksa Temple beneath a clear blue sky in Gyeongju',
+      date: '2026-12-25T13:00:00+09:00',
+      displayDate: '25 December 2026',
+      readTime: '15 min read'
+    },
+    {
       slug: 'gangneung-east-coast-guide.html',
       category: 'coast',
       categoryLabel: 'Coast & Islands',
@@ -259,7 +273,7 @@
       return (item.title + ' ' + item.category + ' ' + item.excerpt).toLowerCase().indexOf(q) !== -1;
     });
     if (!matches.length) {
-      searchResults.innerHTML = '<p class="search-empty">Nothing for “' + escapeHtml(query) + '” yet. Try “Busan”, “KTX”, “IDP”, “Hallasan” or “ferry”.</p>';
+      searchResults.innerHTML = '<p class="search-empty">Nothing for “' + escapeHtml(query) + '” yet. Try “Busan”, “KTX”, “Gyeongju”, “Wolji” or “Hallasan”.</p>';
       return;
     }
     searchResults.innerHTML = matches.map(function (item) {

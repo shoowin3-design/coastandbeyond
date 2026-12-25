@@ -1,6 +1,6 @@
 # Image sources — Coast & Beyond
 
-The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 33 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, and one Jeju provincial government photo under KOGL Type 1). No AI imagery, no watermarks, no close-up faces.
+The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 41 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, and one Jeju provincial government photo and one Cultural Heritage Administration photo under KOGL Type 1). No AI imagery, no watermarks, no close-up faces.
 
 | File | Photographer | Licence | Source |
 | --- | --- | --- | --- |
@@ -38,3 +38,11 @@ The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). Al
 | `jumunjin-fish-market.webp` | Mobius6 | CC BY-SA 4.0 | [Jumunjin Fish Market 20220501 001.jpg](https://commons.wikimedia.org/wiki/File:Jumunjin_Fish_Market_20220501_001.jpg) |
 | `jeongdongjin-station.webp` | 최광모 | CC0 | [Jeongdongjin Station 1.jpg](https://commons.wikimedia.org/wiki/File:Jeongdongjin_Station_1.jpg) |
 | `chodang-sundubu.webp` | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 | [Chodang Sundubu 04 (33422779322).jpg](https://commons.wikimedia.org/wiki/File:Chodang_Sundubu_04_(33422779322).jpg) |
+| `bulguksa-temple-gate.webp` | Basile Morin | CC BY-SA 4.0 | [Bulguksa temple entrance gate stairs flower bed and blue sky in Gyeongju South Korea.jpg](https://commons.wikimedia.org/wiki/File:Bulguksa_temple_entrance_gate_stairs_flower_bed_and_blue_sky_in_Gyeongju_South_Korea.jpg) |
+| `seokguram-buddha.webp` | Cultural Heritage Administration | KOGL Type 1 | [Front view of Buddha at Seokguram.jpg](https://commons.wikimedia.org/wiki/File:Front_view_of_Buddha_at_Seokguram.jpg) |
+| `cheomseongdae-observatory.webp` | Basile Morin | CC BY-SA 4.0 | [Cheomseongdae Observatory under blue sky in Gyeongju South Korea.jpg](https://commons.wikimedia.org/wiki/File:Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg) |
+| `donggung-wolji-night.webp` | Basile Morin | CC BY-SA 4.0 | [Water reflection of Donggung Palace in Wolji Pond at blue hour in Gyeongju South Korea.jpg](https://commons.wikimedia.org/wiki/File:Water_reflection_of_Donggung_Palace_in_Wolji_Pond_at_blue_hour_in_Gyeongju_South_Korea.jpg) |
+| `daereungwon-tumuli-sunset.webp` | Basile Morin | CC BY-SA 4.0 | [Trees surrounded by grassy tumuli at sunset in Daereungwon Tomb Complex of Gyeongju in South Korea.jpg](https://commons.wikimedia.org/wiki/File:Trees_surrounded_by_grassy_tumuli_at_sunset_in_Daereungwon_Tomb_Complex_of_Gyeongju_in_South_Korea.jpg) |
+| `woljeonggyo-bridge-night.webp` | Basile Morin | CC BY-SA 4.0 | [Illuminated Woljeonggyo Bridge at blue hour in Gyeongju South Korea.jpg](https://commons.wikimedia.org/wiki/File:Illuminated_Woljeonggyo_Bridge_at_blue_hour_in_Gyeongju_South_Korea.jpg) |
+| `hwangnidan-gil-street.webp` | Seefooddiet | CC BY-SA 4.0 | [Hwangnidan-gil 02.jpg](https://commons.wikimedia.org/wiki/File:Hwangnidan-gil_02.jpg) |
+| `gyeongju-national-museum.webp` | Christophe95 | CC BY-SA 4.0 | [Gyeongju National Museum in 2018.jpg](https://commons.wikimedia.org/wiki/File:Gyeongju_National_Museum_in_2018.jpg) |
