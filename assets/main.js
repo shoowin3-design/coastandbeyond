@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'jeonju-hanok-village-2-day-itinerary.html',
+      category: 'itineraries',
+      categoryLabel: 'Itineraries',
+      kicker: 'Jeonju · 2-day hanok route',
+      title: 'Jeonju 2-Day Itinerary: Hanok Village, Bibimbap, Gyeonggijeon, Makgeolli Alleys & KTX from Seoul',
+      shortTitle: 'Jeonju 2-day hanok village itinerary',
+      excerpt: 'A two-day Jeonju route in 2026 — KTX fares and times from Yongsan, the bus from Jeonju Station to the Hanok Village, hours and fees for Gyeonggijeon, Jeondong Cathedral, Omokdae and Jeonju Hyanggyo, Nambu Market and its night market, and where to eat bibimbap, kongnamul gukbap and choco pie.',
+      image: 'images/jeonju-hanok-village-rooftops.webp',
+      imageAlt: 'A dense panorama of grey tiled hanok roofs in Jeonju Hanok Village with modern city buildings on the skyline behind them',
+      date: '2026-12-26T13:00:00+09:00',
+      displayDate: '26 December 2026',
+      readTime: '25 min read'
+    },
+    {
       slug: 'gyeongju-ancient-capital-guide.html',
       category: 'culture',
       categoryLabel: 'Culture & Food',

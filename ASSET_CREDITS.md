@@ -6,7 +6,7 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 - CC BY-SA images are used unmodified apart from resizing/re-encoding to WebP; the adapted files remain under the same CC BY-SA licence.
 - Captions on every page carry a short form of the credit (photographer / Wikimedia Commons, licence). This file is the full record.
-- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju).
+- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju) and 26 December 2026 for article 5 (Jeonju).
 
 | File | Dimensions | Size | Photographer / author | Source page | Licence | Used on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -51,6 +51,14 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 | `woljeonggyo-bridge-night.webp` | 1600 × 800 | 151 KB | Basile Morin | [Illuminated Woljeonggyo Bridge at blue hour in Gyeongju South Korea.jpg](https://commons.wikimedia.org/wiki/File:Illuminated_Woljeonggyo_Bridge_at_blue_hour_in_Gyeongju_South_Korea.jpg) | CC BY-SA 4.0 | Gyeongju guide — Woljeonggyo |
 | `hwangnidan-gil-street.webp` | 1600 × 1200 | 332 KB | Seefooddiet | [Hwangnidan-gil 02.jpg](https://commons.wikimedia.org/wiki/File:Hwangnidan-gil_02.jpg) | CC BY-SA 4.0 | Gyeongju guide — Hwangnidan-gil |
 | `gyeongju-national-museum.webp` | 1600 × 1242 | 228 KB | Christophe95 | [Gyeongju National Museum in 2018.jpg](https://commons.wikimedia.org/wiki/File:Gyeongju_National_Museum_in_2018.jpg) | CC BY-SA 4.0 | Gyeongju guide — National Museum |
+| `jeonju-hanok-village-rooftops.webp` | 1600 × 1064 | 395 KB | Bernard Gagnon | [Jeonju Hanok Maeul 02.jpg](https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Maeul_02.jpg) | CC0 | Homepage card · Jeonju guide cover |
+| `gyeonggijeon-gate.webp` | 1600 × 1067 | 357 KB | Mobius6 | [Jeonju Gyeonggijeon 20230408 010.jpg](https://commons.wikimedia.org/wiki/File:Jeonju_Gyeonggijeon_20230408_010.jpg) | CC BY-SA 4.0 | Jeonju guide — Gyeonggijeon |
+| `gyeonggijeon-taejo-shrine.webp` | 1600 × 1109 | 222 KB | Mobius6 | [Jeonju Gyeonggijeon 20230408 062.jpg](https://commons.wikimedia.org/wiki/File:Jeonju_Gyeonggijeon_20230408_062.jpg) | CC BY-SA 4.0 | Jeonju guide — Eojin Museum |
+| `jeondong-cathedral.webp` | 1600 × 1076 | 184 KB | Mobius6 | [Jeondong Catholic Cathedral 20230408 001.jpg](https://commons.wikimedia.org/wiki/File:Jeondong_Catholic_Cathedral_20230408_001.jpg) | CC BY-SA 4.0 | Jeonju guide — Jeondong Cathedral |
+| `omokdae-night.webp` | 1600 × 1201 | 343 KB | Пекту Сан | [Omokdae at night.jpg](https://commons.wikimedia.org/wiki/File:Omokdae_at_night.jpg) | CC0 | Jeonju guide — Omokdae |
+| `jeonju-hyanggyo-daeseongjeon.webp` | 1600 × 1067 | 293 KB | Motoko C. K. | [전주향교 대성전 20240727.jpg](https://commons.wikimedia.org/wiki/File:전주향교_대성전_20240727.jpg) | CC BY 4.0 | Jeonju guide — Jeonju Hyanggyo |
+| `nambu-market-youth-mall.webp` | 1600 × 1063 | 124 KB | Tmannya | [청년몰.JPG](https://commons.wikimedia.org/wiki/File:청년몰.JPG) | CC BY-SA 3.0 | Jeonju guide — Nambu Market Youth Mall |
+| `jeonju-bibimbap-kongnamul-guk.webp` | 1600 × 1067 | 142 KB | ecodallaluna | [Jeonju-bibim-bap and kongnamul-guk.png](https://commons.wikimedia.org/wiki/File:Jeonju-bibim-bap_and_kongnamul-guk.png) | CC BY-SA 2.0 | Jeonju guide — bibimbap and kongnamul-guk |
 
 ## Licence links
 
@@ -65,13 +73,13 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 ## Summary by licence
 
-- CC BY-SA 4.0: 20 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum.
-- CC BY 4.0: 5 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo.
-- CC0: 5 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station.
+- CC BY-SA 4.0: 23 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral.
+- CC BY 4.0: 6 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo, jeonju-hyanggyo-daeseongjeon.
+- CC0: 7 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station, jeonju-hanok-village-rooftops, omokdae-night.
 - CC BY 2.0: 3 image(s) — haedong-yonggungsa-seaside, haeundae-beach-umbrellas, jeju-sea-stack.
 - CC BY 3.0: 1 image(s) — busan-metro-platform.
-- CC BY-SA 2.0: 2 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu.
-- CC BY-SA 3.0: 3 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung.
+- CC BY-SA 2.0: 3 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu, jeonju-bibimbap-kongnamul-guk.
+- CC BY-SA 3.0: 4 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung, nambu-market-youth-mall.
 - KOGL Type 1: 2 image(s) — jeju-city-bus, seokguram-buddha.
 
 > Note: the counts above are a convenience summary — the table is authoritative.

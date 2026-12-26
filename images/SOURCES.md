@@ -1,6 +1,6 @@
 # Image sources — Coast & Beyond
 
-The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 41 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, and one Jeju provincial government photo and one Cultural Heritage Administration photo under KOGL Type 1). No AI imagery, no watermarks, no close-up faces.
+The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 49 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, and one Jeju provincial government photo and one Cultural Heritage Administration photo under KOGL Type 1). No AI imagery, no watermarks, no close-up faces.
 
 | File | Photographer | Licence | Source |
 | --- | --- | --- | --- |
@@ -46,3 +46,11 @@ The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). Al
 | `woljeonggyo-bridge-night.webp` | Basile Morin | CC BY-SA 4.0 | [Illuminated Woljeonggyo Bridge at blue hour in Gyeongju South Korea.jpg](https://commons.wikimedia.org/wiki/File:Illuminated_Woljeonggyo_Bridge_at_blue_hour_in_Gyeongju_South_Korea.jpg) |
 | `hwangnidan-gil-street.webp` | Seefooddiet | CC BY-SA 4.0 | [Hwangnidan-gil 02.jpg](https://commons.wikimedia.org/wiki/File:Hwangnidan-gil_02.jpg) |
 | `gyeongju-national-museum.webp` | Christophe95 | CC BY-SA 4.0 | [Gyeongju National Museum in 2018.jpg](https://commons.wikimedia.org/wiki/File:Gyeongju_National_Museum_in_2018.jpg) |
+| `jeonju-hanok-village-rooftops.webp` | Bernard Gagnon | CC0 | [Jeonju Hanok Maeul 02.jpg](https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Maeul_02.jpg) |
+| `gyeonggijeon-gate.webp` | Mobius6 | CC BY-SA 4.0 | [Jeonju Gyeonggijeon 20230408 010.jpg](https://commons.wikimedia.org/wiki/File:Jeonju_Gyeonggijeon_20230408_010.jpg) |
+| `gyeonggijeon-taejo-shrine.webp` | Mobius6 | CC BY-SA 4.0 | [Jeonju Gyeonggijeon 20230408 062.jpg](https://commons.wikimedia.org/wiki/File:Jeonju_Gyeonggijeon_20230408_062.jpg) |
+| `jeondong-cathedral.webp` | Mobius6 | CC BY-SA 4.0 | [Jeondong Catholic Cathedral 20230408 001.jpg](https://commons.wikimedia.org/wiki/File:Jeondong_Catholic_Cathedral_20230408_001.jpg) |
+| `omokdae-night.webp` | Пекту Сан | CC0 | [Omokdae at night.jpg](https://commons.wikimedia.org/wiki/File:Omokdae_at_night.jpg) |
+| `jeonju-hyanggyo-daeseongjeon.webp` | Motoko C. K. | CC BY 4.0 | [전주향교 대성전 20240727.jpg](https://commons.wikimedia.org/wiki/File:전주향교_대성전_20240727.jpg) |
+| `nambu-market-youth-mall.webp` | Tmannya | CC BY-SA 3.0 | [청년몰.JPG](https://commons.wikimedia.org/wiki/File:청년몰.JPG) |
+| `jeonju-bibimbap-kongnamul-guk.webp` | ecodallaluna | CC BY-SA 2.0 | [Jeonju-bibim-bap and kongnamul-guk.png](https://commons.wikimedia.org/wiki/File:Jeonju-bibim-bap_and_kongnamul-guk.png) |
