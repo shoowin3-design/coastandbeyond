@@ -1,6 +1,6 @@
 # Image sources — Coast & Beyond
 
-The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 49 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, and one Jeju provincial government photo and one Cultural Heritage Administration photo under KOGL Type 1). No AI imagery, no watermarks, no close-up faces.
+The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 57 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
 
 | File | Photographer | Licence | Source |
 | --- | --- | --- | --- |
@@ -54,3 +54,11 @@ The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). Al
 | `jeonju-hyanggyo-daeseongjeon.webp` | Motoko C. K. | CC BY 4.0 | [전주향교 대성전 20240727.jpg](https://commons.wikimedia.org/wiki/File:전주향교_대성전_20240727.jpg) |
 | `nambu-market-youth-mall.webp` | Tmannya | CC BY-SA 3.0 | [청년몰.JPG](https://commons.wikimedia.org/wiki/File:청년몰.JPG) |
 | `jeonju-bibimbap-kongnamul-guk.webp` | ecodallaluna | CC BY-SA 2.0 | [Jeonju-bibim-bap and kongnamul-guk.png](https://commons.wikimedia.org/wiki/File:Jeonju-bibim-bap_and_kongnamul-guk.png) |
+| `ktx-cheongryong-seoul-station.webp` | 생각하는 나무 | CC BY-SA 4.0 | [KTX-Cheongryong Waiting at Seoul Station.jpg](https://commons.wikimedia.org/wiki/File:KTX-Cheongryong_Waiting_at_Seoul_Station.jpg) |
+| `srt-suseo-station.webp` | Jmk2765 | CC BY-SA 3.0 | [SRT train 130000 Series.jpg](https://commons.wikimedia.org/wiki/File:SRT_train_130000_Series.jpg) |
+| `ktx-suseo-platform.webp` | Striker9498 | CC0 | [20260924 Nameboard and Platform 5,6 of KTX Suseo Station.jpg](https://commons.wikimedia.org/wiki/File:20260924_Nameboard_and_Platform_5%2C6_of_KTX_Suseo_Station.jpg) |
+| `seoul-express-bus-terminal.webp` | Korea Tourism Organization / Lee Bumsu | KOGL Type 1 | [Seoul Express Bus Terminal, Seoul.jpg](https://commons.wikimedia.org/wiki/File:Seoul_Express_Bus_Terminal%2C_Seoul.jpg) |
+| `busan-central-bus-terminal.webp` | LERK | CC BY-SA 4.0 | [Busan central bus terminal 20180402 145142.jpg](https://commons.wikimedia.org/wiki/File:Busan_central_bus_terminal_20180402_145142.jpg) |
+| `gimpo-airport-domestic-terminal.webp` | Hajoon0102 | CC BY-SA 4.0 | [GMP domestic.jpg](https://commons.wikimedia.org/wiki/File:GMP_domestic.jpg) |
+| `gimhae-airport-departure-hall.webp` | Minseong Kim | CC BY-SA 4.0 | [Gimhae International Airport Departure Hall.jpg](https://commons.wikimedia.org/wiki/File:Gimhae_International_Airport_Departure_Hall.jpg) |
+| `gimhae-light-rail-airport.webp` | Minseong Kim | CC BY-SA 4.0 | [Busan-Gimhae Light Rail Transit 1000 Series EMU.jpg](https://commons.wikimedia.org/wiki/File:Busan-Gimhae_Light_Rail_Transit_1000_Series_EMU.jpg) |

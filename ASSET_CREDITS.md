@@ -6,7 +6,7 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 - CC BY-SA images are used unmodified apart from resizing/re-encoding to WebP; the adapted files remain under the same CC BY-SA licence.
 - Captions on every page carry a short form of the credit (photographer / Wikimedia Commons, licence). This file is the full record.
-- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju) and 26 December 2026 for article 5 (Jeonju).
+- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju), 26 December 2026 for article 5 (Jeonju) and 27 December 2026 for article 6 (Seoul–Busan transport).
 
 | File | Dimensions | Size | Photographer / author | Source page | Licence | Used on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -59,6 +59,14 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 | `jeonju-hyanggyo-daeseongjeon.webp` | 1600 × 1067 | 293 KB | Motoko C. K. | [전주향교 대성전 20240727.jpg](https://commons.wikimedia.org/wiki/File:전주향교_대성전_20240727.jpg) | CC BY 4.0 | Jeonju guide — Jeonju Hyanggyo |
 | `nambu-market-youth-mall.webp` | 1600 × 1063 | 124 KB | Tmannya | [청년몰.JPG](https://commons.wikimedia.org/wiki/File:청년몰.JPG) | CC BY-SA 3.0 | Jeonju guide — Nambu Market Youth Mall |
 | `jeonju-bibimbap-kongnamul-guk.webp` | 1600 × 1067 | 142 KB | ecodallaluna | [Jeonju-bibim-bap and kongnamul-guk.png](https://commons.wikimedia.org/wiki/File:Jeonju-bibim-bap_and_kongnamul-guk.png) | CC BY-SA 2.0 | Jeonju guide — bibimbap and kongnamul-guk |
+| `ktx-cheongryong-seoul-station.webp` | 1600 × 1067 | 420 KB | 생각하는 나무 | [KTX-Cheongryong Waiting at Seoul Station.jpg](https://commons.wikimedia.org/wiki/File:KTX-Cheongryong_Waiting_at_Seoul_Station.jpg) | CC BY-SA 4.0 | Homepage card · Seoul–Busan guide cover |
+| `srt-suseo-station.webp` | 1600 × 1200 | 158 KB | Jmk2765 | [SRT train 130000 Series.jpg](https://commons.wikimedia.org/wiki/File:SRT_train_130000_Series.jpg) | CC BY-SA 3.0 | Seoul–Busan guide — what changed in 2026 |
+| `ktx-suseo-platform.webp` | 1600 × 900 | 170 KB | Striker9498 | [20260924 Nameboard and Platform 5,6 of KTX Suseo Station.jpg](https://commons.wikimedia.org/wiki/File:20260924_Nameboard_and_Platform_5%2C6_of_KTX_Suseo_Station.jpg) | CC0 | Seoul–Busan guide — KTX from Suseo |
+| `seoul-express-bus-terminal.webp` | 1600 × 1067 | 144 KB | Korea Tourism Organization / Lee Bumsu | [Seoul Express Bus Terminal, Seoul.jpg](https://commons.wikimedia.org/wiki/File:Seoul_Express_Bus_Terminal%2C_Seoul.jpg) | KOGL Type 1 | Seoul–Busan guide — express bus terminal |
+| `busan-central-bus-terminal.webp` | 1600 × 900 | 220 KB | LERK | [Busan central bus terminal 20180402 145142.jpg](https://commons.wikimedia.org/wiki/File:Busan_central_bus_terminal_20180402_145142.jpg) | CC BY-SA 4.0 | Seoul–Busan guide — Nopo bus terminal |
+| `gimpo-airport-domestic-terminal.webp` | 1600 × 1200 | 257 KB | Hajoon0102 | [GMP domestic.jpg](https://commons.wikimedia.org/wiki/File:GMP_domestic.jpg) | CC BY-SA 4.0 | Seoul–Busan guide — flight (Gimpo) |
+| `gimhae-airport-departure-hall.webp` | 1600 × 1067 | 335 KB | Minseong Kim | [Gimhae International Airport Departure Hall.jpg](https://commons.wikimedia.org/wiki/File:Gimhae_International_Airport_Departure_Hall.jpg) | CC BY-SA 4.0 | Seoul–Busan guide — flight (Gimhae) |
+| `gimhae-light-rail-airport.webp` | 1600 × 1017 | 187 KB | Minseong Kim | [Busan-Gimhae Light Rail Transit 1000 Series EMU.jpg](https://commons.wikimedia.org/wiki/File:Busan-Gimhae_Light_Rail_Transit_1000_Series_EMU.jpg) | CC BY-SA 4.0 | Seoul–Busan guide — Gimhae Airport light rail |
 
 ## Licence links
 
@@ -73,13 +81,13 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 ## Summary by licence
 
-- CC BY-SA 4.0: 23 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral.
+- CC BY-SA 4.0: 28 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral, ktx-cheongryong-seoul-station, busan-central-bus-terminal, gimpo-airport-domestic-terminal, gimhae-airport-departure-hall, gimhae-light-rail-airport.
 - CC BY 4.0: 6 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo, jeonju-hyanggyo-daeseongjeon.
-- CC0: 7 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station, jeonju-hanok-village-rooftops, omokdae-night.
+- CC0: 8 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station, jeonju-hanok-village-rooftops, omokdae-night, ktx-suseo-platform.
 - CC BY 2.0: 3 image(s) — haedong-yonggungsa-seaside, haeundae-beach-umbrellas, jeju-sea-stack.
 - CC BY 3.0: 1 image(s) — busan-metro-platform.
 - CC BY-SA 2.0: 3 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu, jeonju-bibimbap-kongnamul-guk.
-- CC BY-SA 3.0: 4 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung, nambu-market-youth-mall.
-- KOGL Type 1: 2 image(s) — jeju-city-bus, seokguram-buddha.
+- CC BY-SA 3.0: 5 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung, nambu-market-youth-mall, srt-suseo-station.
+- KOGL Type 1: 3 image(s) — jeju-city-bus, seokguram-buddha, seoul-express-bus-terminal.
 
 > Note: the counts above are a convenience summary — the table is authoritative.

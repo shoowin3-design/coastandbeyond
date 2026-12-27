@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'seoul-to-busan-ktx-srt-bus-flight-guide.html',
+      category: 'transport',
+      categoryLabel: 'Getting Around',
+      kicker: 'Seoul → Busan · KTX, bus or flight',
+      title: 'Seoul to Busan Transport Guide: KTX vs SRT vs Express Bus vs Flights (2026 Fares & Which to Pick)',
+      shortTitle: 'Seoul to Busan: KTX, SRT, bus or flight',
+      excerpt: 'A 2026 comparison of the four ways from Seoul to Busan — KTX fares and times from Seoul Station and Suseo (the former SRT), express bus classes and overnight departures to Nopo, Gimpo–Gimhae flights with baggage rules, door-to-door times and the KORAIL PASS break-even.',
+      image: 'images/ktx-cheongryong-seoul-station.webp',
+      imageAlt: 'A blue KTX-Cheongryong high-speed train standing at a platform under the glass roof of Seoul Station',
+      date: '2026-12-27T13:00:00+09:00',
+      displayDate: '27 December 2026',
+      readTime: '24 min read'
+    },
+    {
       slug: 'jeonju-hanok-village-2-day-itinerary.html',
       category: 'itineraries',
       categoryLabel: 'Itineraries',
