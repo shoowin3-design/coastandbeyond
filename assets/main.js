@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'yeosu-south-coast-guide.html',
+      category: 'coast',
+      categoryLabel: 'Coast & Islands',
+      kicker: 'Yeosu · South coast',
+      title: 'Yeosu & the South Coast Guide: Odongdo Island, Maritime Cable Car, Hyangiram Hermitage & KTX from Seoul',
+      shortTitle: 'Yeosu & the south coast: Odongdo, cable car, Hyangiram',
+      excerpt: 'A 2026 guide to Yeosu — KTX times and fares from Yongsan to Yeosu Expo, Odongdo Island and the camellia train, the maritime cable car, Dolsan and Geobukseon Bridge at night, Hyangiram Hermitage by city bus, what to eat from gat kimchi to gejang, and a Suncheon Bay day trip.',
+      image: 'images/yeosu-night-harbour.webp',
+      imageAlt: 'Yeosu’s harbour and Dolsan Bridge lit up at night, reflected in the dark water with hills behind the city',
+      date: '2026-12-28T13:00:00+09:00',
+      displayDate: '28 December 2026',
+      readTime: '16 min read'
+    },
+    {
       slug: 'seoul-to-busan-ktx-srt-bus-flight-guide.html',
       category: 'transport',
       categoryLabel: 'Getting Around',

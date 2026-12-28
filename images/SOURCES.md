@@ -1,6 +1,6 @@
 # Image sources — Coast & Beyond
 
-The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 57 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
+The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 65 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, CC BY 2.0 KR, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
 
 | File | Photographer | Licence | Source |
 | --- | --- | --- | --- |
@@ -62,3 +62,11 @@ The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). Al
 | `gimpo-airport-domestic-terminal.webp` | Hajoon0102 | CC BY-SA 4.0 | [GMP domestic.jpg](https://commons.wikimedia.org/wiki/File:GMP_domestic.jpg) |
 | `gimhae-airport-departure-hall.webp` | Minseong Kim | CC BY-SA 4.0 | [Gimhae International Airport Departure Hall.jpg](https://commons.wikimedia.org/wiki/File:Gimhae_International_Airport_Departure_Hall.jpg) |
 | `gimhae-light-rail-airport.webp` | Minseong Kim | CC BY-SA 4.0 | [Busan-Gimhae Light Rail Transit 1000 Series EMU.jpg](https://commons.wikimedia.org/wiki/File:Busan-Gimhae_Light_Rail_Transit_1000_Series_EMU.jpg) |
+| `yeosu-night-harbour.webp` | thomas park | CC BY 2.0 | [Yeosu by night.jpg](https://commons.wikimedia.org/wiki/File:Yeosu_by_night.jpg) |
+| `ktx-yeosu-expo-station.webp` | revi | CC BY 2.0 KR | [KTX 008.jpg](https://commons.wikimedia.org/wiki/File:KTX_008.jpg) |
+| `odongdo-camellia-train.webp` | Mobius6 | CC BY-SA 4.0 | [Odongdo Dongbaeg Train 20180929 001.jpg](https://commons.wikimedia.org/wiki/File:Odongdo_Dongbaeg_Train_20180929_001.jpg) |
+| `yeosu-maritime-cable-car.webp` | Toobigtokale | CC BY-SA 4.0 | [Yeosu Maritime Cable Car View.jpg](https://commons.wikimedia.org/wiki/File:Yeosu_Maritime_Cable_Car_View.jpg) |
+| `dolsan-bridge-yeosu.webp` | Mobius6 | CC BY-SA 4.0 | [Dolsan Bridge 20180929 003.jpg](https://commons.wikimedia.org/wiki/File:Dolsan_Bridge_20180929_003.jpg) |
+| `hyangiram-temple-cliff.webp` | JayHyuck Shin | CC BY-SA 2.0 | [Hyangilam 11.jpg](https://commons.wikimedia.org/wiki/File:Hyangilam_11.jpg) |
+| `yeosu-gejang-baekban.webp` | hyolee2 | CC BY-SA 3.0 | [Gaejang Baekban3.JPG](https://commons.wikimedia.org/wiki/File:Gaejang_Baekban3.JPG) |
+| `suncheon-bay-wetland.webp` | 최광모 | CC0 | [20150808순천만DSC01733.jpg](https://commons.wikimedia.org/wiki/File:20150808%EC%88%9C%EC%B2%9C%EB%A7%8CDSC01733.jpg) |

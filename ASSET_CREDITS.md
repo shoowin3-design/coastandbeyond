@@ -6,7 +6,7 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 - CC BY-SA images are used unmodified apart from resizing/re-encoding to WebP; the adapted files remain under the same CC BY-SA licence.
 - Captions on every page carry a short form of the credit (photographer / Wikimedia Commons, licence). This file is the full record.
-- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju), 26 December 2026 for article 5 (Jeonju) and 27 December 2026 for article 6 (Seoul–Busan transport).
+- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju), 26 December 2026 for article 5 (Jeonju), 27 December 2026 for article 6 (Seoul–Busan transport) and 28 December 2026 for article 7 (Yeosu & the south coast).
 
 | File | Dimensions | Size | Photographer / author | Source page | Licence | Used on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -67,11 +67,20 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 | `gimpo-airport-domestic-terminal.webp` | 1600 × 1200 | 257 KB | Hajoon0102 | [GMP domestic.jpg](https://commons.wikimedia.org/wiki/File:GMP_domestic.jpg) | CC BY-SA 4.0 | Seoul–Busan guide — flight (Gimpo) |
 | `gimhae-airport-departure-hall.webp` | 1600 × 1067 | 335 KB | Minseong Kim | [Gimhae International Airport Departure Hall.jpg](https://commons.wikimedia.org/wiki/File:Gimhae_International_Airport_Departure_Hall.jpg) | CC BY-SA 4.0 | Seoul–Busan guide — flight (Gimhae) |
 | `gimhae-light-rail-airport.webp` | 1600 × 1017 | 187 KB | Minseong Kim | [Busan-Gimhae Light Rail Transit 1000 Series EMU.jpg](https://commons.wikimedia.org/wiki/File:Busan-Gimhae_Light_Rail_Transit_1000_Series_EMU.jpg) | CC BY-SA 4.0 | Seoul–Busan guide — Gimhae Airport light rail |
+| `yeosu-night-harbour.webp` | 1600 × 1076 | 120 KB | thomas park | [Yeosu by night.jpg](https://commons.wikimedia.org/wiki/File:Yeosu_by_night.jpg) | CC BY 2.0 | Homepage card · Yeosu guide cover |
+| `ktx-yeosu-expo-station.webp` | 1600 × 1200 | 376 KB | revi | [KTX 008.jpg](https://commons.wikimedia.org/wiki/File:KTX_008.jpg) | CC BY 2.0 KR | Yeosu guide — KTX from Yongsan |
+| `odongdo-camellia-train.webp` | 1600 × 1067 | 261 KB | Mobius6 | [Odongdo Dongbaeg Train 20180929 001.jpg](https://commons.wikimedia.org/wiki/File:Odongdo_Dongbaeg_Train_20180929_001.jpg) | CC BY-SA 4.0 | Yeosu guide — Odongdo Island |
+| `yeosu-maritime-cable-car.webp` | 1600 × 1200 | 293 KB | Toobigtokale | [Yeosu Maritime Cable Car View.jpg](https://commons.wikimedia.org/wiki/File:Yeosu_Maritime_Cable_Car_View.jpg) | CC BY-SA 4.0 | Yeosu guide — maritime cable car |
+| `dolsan-bridge-yeosu.webp` | 1600 × 1067 | 275 KB | Mobius6 | [Dolsan Bridge 20180929 003.jpg](https://commons.wikimedia.org/wiki/File:Dolsan_Bridge_20180929_003.jpg) | CC BY-SA 4.0 | Yeosu guide — Dolsan Bridge & night view |
+| `hyangiram-temple-cliff.webp` | 1600 × 1200 | 343 KB | JayHyuck Shin | [Hyangilam 11.jpg](https://commons.wikimedia.org/wiki/File:Hyangilam_11.jpg) | CC BY-SA 2.0 | Yeosu guide — Hyangiram Hermitage |
+| `yeosu-gejang-baekban.webp` | 1600 × 1200 | 97 KB | hyolee2 | [Gaejang Baekban3.JPG](https://commons.wikimedia.org/wiki/File:Gaejang_Baekban3.JPG) | CC BY-SA 3.0 | Yeosu guide — Yeosu's table |
+| `suncheon-bay-wetland.webp` | 1600 × 1067 | 157 KB | 최광모 | [20150808순천만DSC01733.jpg](https://commons.wikimedia.org/wiki/File:20150808%EC%88%9C%EC%B2%9C%EB%A7%8CDSC01733.jpg) | CC0 | Yeosu guide — Suncheon Bay side trip |
 
 ## Licence links
 
 - CC0 1.0 Universal — https://creativecommons.org/publicdomain/zero/1.0/
 - CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- CC BY 2.0 KR — https://creativecommons.org/licenses/by/2.0/kr/
 - CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
 - CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 - CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
@@ -81,13 +90,14 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 ## Summary by licence
 
-- CC BY-SA 4.0: 28 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral, ktx-cheongryong-seoul-station, busan-central-bus-terminal, gimpo-airport-domestic-terminal, gimhae-airport-departure-hall, gimhae-light-rail-airport.
+- CC BY-SA 4.0: 31 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral, ktx-cheongryong-seoul-station, busan-central-bus-terminal, gimpo-airport-domestic-terminal, gimhae-airport-departure-hall, gimhae-light-rail-airport, odongdo-camellia-train, yeosu-maritime-cable-car, dolsan-bridge-yeosu.
 - CC BY 4.0: 6 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo, jeonju-hyanggyo-daeseongjeon.
-- CC0: 8 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station, jeonju-hanok-village-rooftops, omokdae-night, ktx-suseo-platform.
-- CC BY 2.0: 3 image(s) — haedong-yonggungsa-seaside, haeundae-beach-umbrellas, jeju-sea-stack.
+- CC0: 9 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station, jeonju-hanok-village-rooftops, omokdae-night, ktx-suseo-platform, suncheon-bay-wetland.
+- CC BY 2.0: 4 image(s) — haedong-yonggungsa-seaside, haeundae-beach-umbrellas, jeju-sea-stack, yeosu-night-harbour.
+- CC BY 2.0 KR: 1 image(s) — ktx-yeosu-expo-station.
 - CC BY 3.0: 1 image(s) — busan-metro-platform.
-- CC BY-SA 2.0: 3 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu, jeonju-bibimbap-kongnamul-guk.
-- CC BY-SA 3.0: 5 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung, nambu-market-youth-mall, srt-suseo-station.
+- CC BY-SA 2.0: 4 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu, jeonju-bibimbap-kongnamul-guk, hyangiram-temple-cliff.
+- CC BY-SA 3.0: 6 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung, nambu-market-youth-mall, srt-suseo-station, yeosu-gejang-baekban.
 - KOGL Type 1: 3 image(s) — jeju-city-bus, seokguram-buddha, seoul-express-bus-terminal.
 
 > Note: the counts above are a convenience summary — the table is authoritative.
