@@ -6,7 +6,7 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 - CC BY-SA images are used unmodified apart from resizing/re-encoding to WebP; the adapted files remain under the same CC BY-SA licence.
 - Captions on every page carry a short form of the credit (photographer / Wikimedia Commons, licence). This file is the full record.
-- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju), 26 December 2026 for article 5 (Jeonju), 27 December 2026 for article 6 (Seoul–Busan transport) and 28 December 2026 for article 7 (Yeosu & the south coast).
+- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju), 26 December 2026 for article 5 (Jeonju), 27 December 2026 for article 6 (Seoul–Busan transport), 28 December 2026 for article 7 (Yeosu & the south coast) and 29 December 2026 for article 8 (Andong & Hahoe).
 
 | File | Dimensions | Size | Photographer / author | Source page | Licence | Used on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -76,6 +76,17 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 | `yeosu-gejang-baekban.webp` | 1600 × 1200 | 97 KB | hyolee2 | [Gaejang Baekban3.JPG](https://commons.wikimedia.org/wiki/File:Gaejang_Baekban3.JPG) | CC BY-SA 3.0 | Yeosu guide — Yeosu's table |
 | `suncheon-bay-wetland.webp` | 1600 × 1067 | 157 KB | 최광모 | [20150808순천만DSC01733.jpg](https://commons.wikimedia.org/wiki/File:20150808%EC%88%9C%EC%B2%9C%EB%A7%8CDSC01733.jpg) | CC0 | Yeosu guide — Suncheon Bay side trip |
 
+| `hahoe-village-buyongdae.webp` | 1600 × 902 | 268 KB | Bernard Gagnon | [Hahoe Folk Village 01.jpg](https://commons.wikimedia.org/wiki/File:Hahoe_Folk_Village_01.jpg) | CC0 | Homepage card · Andong guide cover |
+| `hahoe-village-hanok-lane.webp` | 1600 × 900 | 352 KB | De-Shao Liu (Terry850324) | [Hahoe Folk Village, Andong 2018-08-31-01.jpg](https://commons.wikimedia.org/wiki/File:Hahoe_Folk_Village,_Andong_2018-08-31-01.jpg) | CC BY-SA 4.0 | Andong guide — Hahoe village lanes |
+| `hahoe-mask-dance.webp` | 1600 × 1057 | 301 KB | Bernard Gagnon | [Hahoe Byeolsingut Tallori 04.jpg](https://commons.wikimedia.org/wiki/File:Hahoe_Byeolsingut_Tallori_04.jpg) | CC0 | Andong guide — Hahoe mask dance |
+| `hahoe-mask-yangban.webp` | 1600 × 1046 | 281 KB | Bernard Gagnon | [Hahoe World Mask Museum 05.jpg](https://commons.wikimedia.org/wiki/File:Hahoe_World_Mask_Museum_05.jpg) | CC0 | Andong guide — Hahoe masks |
+| `byeongsan-seowon-aerial.webp` | 1600 × 898 | 492 KB | limhyungkyu | [병산서원-1.jpg](https://commons.wikimedia.org/wiki/File:%EB%B3%91%EC%82%B0%EC%84%9C%EC%9B%90-1.jpg) | CC BY-SA 4.0 | Andong guide — Byeongsan Seowon aerial |
+| `byeongsan-seowon-mandaeru.webp` | 1440 × 810 | 216 KB | Ahn seung nam | [병산서원 만대루-1.jpg](https://commons.wikimedia.org/wiki/File:%EB%B3%91%EC%82%B0%EC%84%9C%EC%9B%90_%EB%A7%8C%EB%8C%80%EB%A3%A8-1.jpg) | CC BY-SA 4.0 | Andong guide — Mandaeru |
+| `dosan-seowon.webp` | 1600 × 1067 | 461 KB | 최옥석 | [도산서원 (6).jpg](https://commons.wikimedia.org/wiki/File:%EB%8F%84%EC%82%B0%EC%84%9C%EC%9B%90_(6).jpg) | CC BY-SA 4.0 | Andong guide — Dosan Seowon |
+| `woryeonggyo-bridge.webp` | 1600 × 934 | 319 KB | Bernard Gagnon | [Weolyeonggyo Bridge 01.jpg](https://commons.wikimedia.org/wiki/File:Weolyeonggyo_Bridge_01.jpg) | CC0 | Andong guide — Wolyeonggyo Bridge |
+| `andong-jjimdak.webp` | 1600 × 1200 | 227 KB | shizu k (shezzz) | [Korean cuisine-Andong jjimdak-01.jpg](https://commons.wikimedia.org/wiki/File:Korean_cuisine-Andong_jjimdak-01.jpg) | CC BY-SA 2.0 | Andong guide — jjimdak |
+| `ktx-eum-cheongnyangni.webp` | 1600 × 901 | 218 KB | Aspere | [231226 청량리역 KTX-이음.jpg](https://commons.wikimedia.org/wiki/File:231226_%EC%B2%AD%EB%9F%89%EB%A6%AC%EC%97%AD_KTX-%EC%9D%B4%EC%9D%8C.jpg) | CC0 | Andong guide — KTX-Eum |
+
 ## Licence links
 
 - CC0 1.0 Universal — https://creativecommons.org/publicdomain/zero/1.0/
@@ -90,13 +101,13 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 ## Summary by licence
 
-- CC BY-SA 4.0: 31 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral, ktx-cheongryong-seoul-station, busan-central-bus-terminal, gimpo-airport-domestic-terminal, gimhae-airport-departure-hall, gimhae-light-rail-airport, odongdo-camellia-train, yeosu-maritime-cable-car, dolsan-bridge-yeosu.
+- CC BY-SA 4.0: 35 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral, ktx-cheongryong-seoul-station, busan-central-bus-terminal, gimpo-airport-domestic-terminal, gimhae-airport-departure-hall, gimhae-light-rail-airport, odongdo-camellia-train, yeosu-maritime-cable-car, dolsan-bridge-yeosu, hahoe-village-hanok-lane, byeongsan-seowon-aerial, byeongsan-seowon-mandaeru, dosan-seowon.
 - CC BY 4.0: 6 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo, jeonju-hyanggyo-daeseongjeon.
-- CC0: 9 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station, jeonju-hanok-village-rooftops, omokdae-night, ktx-suseo-platform, suncheon-bay-wetland.
+- CC0: 14 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station, jeonju-hanok-village-rooftops, omokdae-night, ktx-suseo-platform, suncheon-bay-wetland, hahoe-village-buyongdae, hahoe-mask-dance, hahoe-mask-yangban, woryeonggyo-bridge, ktx-eum-cheongnyangni.
 - CC BY 2.0: 4 image(s) — haedong-yonggungsa-seaside, haeundae-beach-umbrellas, jeju-sea-stack, yeosu-night-harbour.
 - CC BY 2.0 KR: 1 image(s) — ktx-yeosu-expo-station.
 - CC BY 3.0: 1 image(s) — busan-metro-platform.
-- CC BY-SA 2.0: 4 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu, jeonju-bibimbap-kongnamul-guk, hyangiram-temple-cliff.
+- CC BY-SA 2.0: 5 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu, jeonju-bibimbap-kongnamul-guk, hyangiram-temple-cliff, andong-jjimdak.
 - CC BY-SA 3.0: 6 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung, nambu-market-youth-mall, srt-suseo-station, yeosu-gejang-baekban.
 - KOGL Type 1: 3 image(s) — jeju-city-bus, seokguram-buddha, seoul-express-bus-terminal.
 

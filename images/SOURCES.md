@@ -1,6 +1,6 @@
 # Image sources — Coast & Beyond
 
-The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 65 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, CC BY 2.0 KR, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
+The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 75 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, CC BY 2.0 KR, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
 
 | File | Photographer | Licence | Source |
 | --- | --- | --- | --- |
@@ -70,3 +70,13 @@ The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). Al
 | `hyangiram-temple-cliff.webp` | JayHyuck Shin | CC BY-SA 2.0 | [Hyangilam 11.jpg](https://commons.wikimedia.org/wiki/File:Hyangilam_11.jpg) |
 | `yeosu-gejang-baekban.webp` | hyolee2 | CC BY-SA 3.0 | [Gaejang Baekban3.JPG](https://commons.wikimedia.org/wiki/File:Gaejang_Baekban3.JPG) |
 | `suncheon-bay-wetland.webp` | 최광모 | CC0 | [20150808순천만DSC01733.jpg](https://commons.wikimedia.org/wiki/File:20150808%EC%88%9C%EC%B2%9C%EB%A7%8CDSC01733.jpg) |
+| `hahoe-village-buyongdae.webp` | Bernard Gagnon | CC0 | [Hahoe Folk Village 01.jpg](https://commons.wikimedia.org/wiki/File:Hahoe_Folk_Village_01.jpg) |
+| `hahoe-village-hanok-lane.webp` | De-Shao Liu (Terry850324) | CC BY-SA 4.0 | [Hahoe Folk Village, Andong 2018-08-31-01.jpg](https://commons.wikimedia.org/wiki/File:Hahoe_Folk_Village,_Andong_2018-08-31-01.jpg) |
+| `hahoe-mask-dance.webp` | Bernard Gagnon | CC0 | [Hahoe Byeolsingut Tallori 04.jpg](https://commons.wikimedia.org/wiki/File:Hahoe_Byeolsingut_Tallori_04.jpg) |
+| `hahoe-mask-yangban.webp` | Bernard Gagnon | CC0 | [Hahoe World Mask Museum 05.jpg](https://commons.wikimedia.org/wiki/File:Hahoe_World_Mask_Museum_05.jpg) |
+| `byeongsan-seowon-aerial.webp` | limhyungkyu | CC BY-SA 4.0 | [병산서원-1.jpg](https://commons.wikimedia.org/wiki/File:%EB%B3%91%EC%82%B0%EC%84%9C%EC%9B%90-1.jpg) |
+| `byeongsan-seowon-mandaeru.webp` | Ahn seung nam | CC BY-SA 4.0 | [병산서원 만대루-1.jpg](https://commons.wikimedia.org/wiki/File:%EB%B3%91%EC%82%B0%EC%84%9C%EC%9B%90_%EB%A7%8C%EB%8C%80%EB%A3%A8-1.jpg) |
+| `dosan-seowon.webp` | 최옥석 | CC BY-SA 4.0 | [도산서원 (6).jpg](https://commons.wikimedia.org/wiki/File:%EB%8F%84%EC%82%B0%EC%84%9C%EC%9B%90_(6).jpg) |
+| `woryeonggyo-bridge.webp` | Bernard Gagnon | CC0 | [Weolyeonggyo Bridge 01.jpg](https://commons.wikimedia.org/wiki/File:Weolyeonggyo_Bridge_01.jpg) |
+| `andong-jjimdak.webp` | shizu k (shezzz) | CC BY-SA 2.0 | [Korean cuisine-Andong jjimdak-01.jpg](https://commons.wikimedia.org/wiki/File:Korean_cuisine-Andong_jjimdak-01.jpg) |
+| `ktx-eum-cheongnyangni.webp` | Aspere | CC0 | [231226 청량리역 KTX-이음.jpg](https://commons.wikimedia.org/wiki/File:231226_%EC%B2%AD%EB%9F%89%EB%A6%AC%EC%97%AD_KTX-%EC%9D%B4%EC%9D%8C.jpg) |

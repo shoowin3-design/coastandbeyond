@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'andong-hahoe-folk-village-guide.html',
+      category: 'culture',
+      categoryLabel: 'Culture & Food',
+      kicker: 'Andong · Hahoe & seowon country',
+      title: 'Andong Guide: Hahoe Folk Village, Byeongsan Seowon, Mask Dance & Jjimdak (KTX-Eum from Seoul)',
+      shortTitle: 'Andong: Hahoe village, mask dance & jjimdak',
+      excerpt: 'A 2026 guide to Andong — KTX-Eum times and fares from Cheongnyangni and Seoul Station, the 210 bus to Hahoe Folk Village and Byeongsan Seowon, Hahoe mask dance and Seon-yu-jul-bul-nori schedules, Dosan Seowon, Wolyeonggyo Bridge at night, and where to eat jjimdak, salted mackerel and heotjesatbap.',
+      image: 'images/hahoe-village-buyongdae.webp',
+      imageAlt: 'Hahoe Folk Village seen from the cliff of Buyongdae, tiled and thatched roofs clustered inside the S-shaped bend of the Nakdong River with mountains behind',
+      date: '2026-12-29T13:00:00+09:00',
+      displayDate: '29 December 2026',
+      readTime: '21 min read'
+    },
+    {
       slug: 'yeosu-south-coast-guide.html',
       category: 'coast',
       categoryLabel: 'Coast & Islands',
