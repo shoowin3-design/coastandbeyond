@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'sokcho-seoraksan-2-day-itinerary.html',
+      category: 'itineraries',
+      categoryLabel: 'Itineraries',
+      kicker: 'Sokcho · Seoraksan 2-day route',
+      title: 'Sokcho & Seoraksan 2-Day Itinerary: Cable Car, Ulsanbawi, Abai Village, Jungang Market & Express Bus from Seoul',
+      shortTitle: 'Sokcho & Seoraksan: 2-day itinerary',
+      excerpt: 'A 2026 two-day Sokcho and Seoraksan itinerary — express bus times and fares from Seoul\u2019s Express Bus Terminal and Dong Seoul, city buses 7 and 7-1, free park entry and the entry-time rules, the Gwongeumseong cable car (16,000 won), the Ulsanbawi hike, Biseondae, Abai Village\u2019s gaetbae ferry, Sokcho Jungang Market, the beach and Cheoksan hot springs.',
+      image: 'images/ulsanbawi-rock.webp',
+      imageAlt: 'The pale granite pinnacles of Ulsanbawi in Seoraksan rising above dark green pine trees under a clear blue sky',
+      date: '2026-12-30T13:00:00+09:00',
+      displayDate: '30 December 2026',
+      readTime: '24 min read'
+    },
+    {
       slug: 'andong-hahoe-folk-village-guide.html',
       category: 'culture',
       categoryLabel: 'Culture & Food',

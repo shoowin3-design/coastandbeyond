@@ -6,7 +6,7 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 - CC BY-SA images are used unmodified apart from resizing/re-encoding to WebP; the adapted files remain under the same CC BY-SA licence.
 - Captions on every page carry a short form of the credit (photographer / Wikimedia Commons, licence). This file is the full record.
-- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju), 26 December 2026 for article 5 (Jeonju), 27 December 2026 for article 6 (Seoul–Busan transport), 28 December 2026 for article 7 (Yeosu & the south coast) and 29 December 2026 for article 8 (Andong & Hahoe).
+- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju), 26 December 2026 for article 5 (Jeonju), 27 December 2026 for article 6 (Seoul–Busan transport), 28 December 2026 for article 7 (Yeosu & the south coast) 29 December 2026 for article 8 (Andong & Hahoe) and 30 December 2026 for article 9 (Sokcho & Seoraksan).
 
 | File | Dimensions | Size | Photographer / author | Source page | Licence | Used on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -87,6 +87,18 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 | `andong-jjimdak.webp` | 1600 × 1200 | 227 KB | shizu k (shezzz) | [Korean cuisine-Andong jjimdak-01.jpg](https://commons.wikimedia.org/wiki/File:Korean_cuisine-Andong_jjimdak-01.jpg) | CC BY-SA 2.0 | Andong guide — jjimdak |
 | `ktx-eum-cheongnyangni.webp` | 1600 × 901 | 218 KB | Aspere | [231226 청량리역 KTX-이음.jpg](https://commons.wikimedia.org/wiki/File:231226_%EC%B2%AD%EB%9F%89%EB%A6%AC%EC%97%AD_KTX-%EC%9D%B4%EC%9D%8C.jpg) | CC0 | Andong guide — KTX-Eum |
 
+| `ulsanbawi-rock.webp` | 1600 × 1200 | 318 KB | Lcarrion88 | [Ulsanbawi Rock.jpg](https://commons.wikimedia.org/wiki/File:Ulsanbawi_Rock.jpg) | CC BY-SA 4.0 | Homepage card · Sokcho & Seoraksan guide cover |
+| `sokcho-express-bus-terminal.webp` | 1600 × 1067 | 234 KB | YanggoK | [속초고속터미널 외부.png](https://commons.wikimedia.org/wiki/File:%EC%86%8D%EC%B4%88%EA%B3%A0%EC%86%8D%ED%84%B0%EB%AF%B8%EB%84%90_%EC%99%B8%EB%B6%80.png) | CC BY 4.0 | Sokcho guide — express bus terminal |
+| `seoraksan-cable-car.webp` | 1600 × 1067 | 720 KB | Dr. Thomas Liptak | [Sokcho, Seoraksan National Park, Seorak Cable Car.jpg](https://commons.wikimedia.org/wiki/File:Sokcho,_Seoraksan_National_Park,_Seorak_Cable_Car.jpg) | CC BY-SA 4.0 | Sokcho guide — Gwongeumseong cable car |
+| `gwongeumseong-ridge.webp` | 1600 × 678 | 259 KB | Steve46814 | [Korea-Seoraksan-Mount Gwongeumseong-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Seoraksan-Mount_Gwongeumseong-01.jpg) | CC BY-SA 3.0 | Sokcho guide — Gwongeumseong ridge |
+| `sinheungsa-temple.webp` | 1600 × 993 | 445 KB | Bernard Gagnon | [Sinheungsa Temple 02.jpg](https://commons.wikimedia.org/wiki/File:Sinheungsa_Temple_02.jpg) | CC0 | Sokcho guide — Sinheungsa Temple |
+| `heundeulbawi-rock.webp` | 1280 × 845 | 375 KB | Steve46814 | [Korea-Seoraksan-Kyejoam-Heundeulbawi-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Seoraksan-Kyejoam-Heundeulbawi-01.jpg) | CC BY-SA 3.0 | Sokcho guide — Heundeulbawi on the Ulsanbawi trail |
+| `biseondae-rocks.webp` | 1600 × 1067 | 407 KB | De-Shao Liu (Terry850324) | [Biseondae-2018-09-02-01.jpg](https://commons.wikimedia.org/wiki/File:Biseondae-2018-09-02-01.jpg) | CC BY-SA 4.0 | Sokcho guide — Biseondae |
+| `abai-village-gaetbae.webp` | 1600 × 1067 | 171 KB | Mobius6 | [Gaetbae 20221209 003.jpg](https://commons.wikimedia.org/wiki/File:Gaetbae_20221209_003.jpg) | CC BY-SA 4.0 | Sokcho guide — Abai Village gaetbae ferry |
+| `sokcho-central-market.webp` | 1600 × 900 | 365 KB | Bernard Gagnon | [Sokcho Central Market 02.jpg](https://commons.wikimedia.org/wiki/File:Sokcho_Central_Market_02.jpg) | CC0 | Sokcho guide — Jungang Market |
+| `yeonggeumjeong-pavilion.webp` | 1600 × 1067 | 142 KB | Mobius6 | [Yeonggeumjeong 20221209 010.jpg](https://commons.wikimedia.org/wiki/File:Yeonggeumjeong_20221209_010.jpg) | CC BY-SA 4.0 | Sokcho guide — Yeonggeumjeong |
+| `sokcho-beach.webp` | 1600 × 1067 | 465 KB | Dr. Thomas Liptak | [Sokcho, Sokcho Beach.jpg](https://commons.wikimedia.org/wiki/File:Sokcho,_Sokcho_Beach.jpg) | CC BY-SA 4.0 | Sokcho guide — Sokcho Beach |
+
 ## Licence links
 
 - CC0 1.0 Universal — https://creativecommons.org/publicdomain/zero/1.0/
@@ -101,14 +113,14 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 ## Summary by licence
 
-- CC BY-SA 4.0: 35 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral, ktx-cheongryong-seoul-station, busan-central-bus-terminal, gimpo-airport-domestic-terminal, gimhae-airport-departure-hall, gimhae-light-rail-airport, odongdo-camellia-train, yeosu-maritime-cable-car, dolsan-bridge-yeosu, hahoe-village-hanok-lane, byeongsan-seowon-aerial, byeongsan-seowon-mandaeru, dosan-seowon.
-- CC BY 4.0: 6 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo, jeonju-hyanggyo-daeseongjeon.
-- CC0: 14 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station, jeonju-hanok-village-rooftops, omokdae-night, ktx-suseo-platform, suncheon-bay-wetland, hahoe-village-buyongdae, hahoe-mask-dance, hahoe-mask-yangban, woryeonggyo-bridge, ktx-eum-cheongnyangni.
+- CC BY-SA 4.0: 41 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral, ktx-cheongryong-seoul-station, busan-central-bus-terminal, gimpo-airport-domestic-terminal, gimhae-airport-departure-hall, gimhae-light-rail-airport, odongdo-camellia-train, yeosu-maritime-cable-car, dolsan-bridge-yeosu, hahoe-village-hanok-lane, byeongsan-seowon-aerial, byeongsan-seowon-mandaeru, dosan-seowon, ulsanbawi-rock, seoraksan-cable-car, biseondae-rocks, abai-village-gaetbae, yeonggeumjeong-pavilion, sokcho-beach.
+- CC BY 4.0: 7 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo, jeonju-hyanggyo-daeseongjeon, sokcho-express-bus-terminal.
+- CC0: 16 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station, jeonju-hanok-village-rooftops, omokdae-night, ktx-suseo-platform, suncheon-bay-wetland, hahoe-village-buyongdae, hahoe-mask-dance, hahoe-mask-yangban, woryeonggyo-bridge, ktx-eum-cheongnyangni, sinheungsa-temple, sokcho-central-market.
 - CC BY 2.0: 4 image(s) — haedong-yonggungsa-seaside, haeundae-beach-umbrellas, jeju-sea-stack, yeosu-night-harbour.
 - CC BY 2.0 KR: 1 image(s) — ktx-yeosu-expo-station.
 - CC BY 3.0: 1 image(s) — busan-metro-platform.
 - CC BY-SA 2.0: 5 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu, jeonju-bibimbap-kongnamul-guk, hyangiram-temple-cliff, andong-jjimdak.
-- CC BY-SA 3.0: 6 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung, nambu-market-youth-mall, srt-suseo-station, yeosu-gejang-baekban.
+- CC BY-SA 3.0: 8 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung, nambu-market-youth-mall, srt-suseo-station, yeosu-gejang-baekban, gwongeumseong-ridge, heundeulbawi-rock.
 - KOGL Type 1: 3 image(s) — jeju-city-bus, seokguram-buddha, seoul-express-bus-terminal.
 
 > Note: the counts above are a convenience summary — the table is authoritative.

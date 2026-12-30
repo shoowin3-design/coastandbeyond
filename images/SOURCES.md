@@ -1,6 +1,6 @@
 # Image sources — Coast & Beyond
 
-The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 75 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, CC BY 2.0 KR, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
+The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 86 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, CC BY 2.0 KR, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
 
 | File | Photographer | Licence | Source |
 | --- | --- | --- | --- |
@@ -80,3 +80,14 @@ The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). Al
 | `woryeonggyo-bridge.webp` | Bernard Gagnon | CC0 | [Weolyeonggyo Bridge 01.jpg](https://commons.wikimedia.org/wiki/File:Weolyeonggyo_Bridge_01.jpg) |
 | `andong-jjimdak.webp` | shizu k (shezzz) | CC BY-SA 2.0 | [Korean cuisine-Andong jjimdak-01.jpg](https://commons.wikimedia.org/wiki/File:Korean_cuisine-Andong_jjimdak-01.jpg) |
 | `ktx-eum-cheongnyangni.webp` | Aspere | CC0 | [231226 청량리역 KTX-이음.jpg](https://commons.wikimedia.org/wiki/File:231226_%EC%B2%AD%EB%9F%89%EB%A6%AC%EC%97%AD_KTX-%EC%9D%B4%EC%9D%8C.jpg) |
+| `ulsanbawi-rock.webp` | Lcarrion88 | CC BY-SA 4.0 | [Ulsanbawi Rock.jpg](https://commons.wikimedia.org/wiki/File:Ulsanbawi_Rock.jpg) |
+| `sokcho-express-bus-terminal.webp` | YanggoK | CC BY 4.0 | [속초고속터미널 외부.png](https://commons.wikimedia.org/wiki/File:%EC%86%8D%EC%B4%88%EA%B3%A0%EC%86%8D%ED%84%B0%EB%AF%B8%EB%84%90_%EC%99%B8%EB%B6%80.png) |
+| `seoraksan-cable-car.webp` | Dr. Thomas Liptak | CC BY-SA 4.0 | [Sokcho, Seoraksan National Park, Seorak Cable Car.jpg](https://commons.wikimedia.org/wiki/File:Sokcho,_Seoraksan_National_Park,_Seorak_Cable_Car.jpg) |
+| `gwongeumseong-ridge.webp` | Steve46814 | CC BY-SA 3.0 | [Korea-Seoraksan-Mount Gwongeumseong-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Seoraksan-Mount_Gwongeumseong-01.jpg) |
+| `sinheungsa-temple.webp` | Bernard Gagnon | CC0 | [Sinheungsa Temple 02.jpg](https://commons.wikimedia.org/wiki/File:Sinheungsa_Temple_02.jpg) |
+| `heundeulbawi-rock.webp` | Steve46814 | CC BY-SA 3.0 | [Korea-Seoraksan-Kyejoam-Heundeulbawi-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Seoraksan-Kyejoam-Heundeulbawi-01.jpg) |
+| `biseondae-rocks.webp` | De-Shao Liu (Terry850324) | CC BY-SA 4.0 | [Biseondae-2018-09-02-01.jpg](https://commons.wikimedia.org/wiki/File:Biseondae-2018-09-02-01.jpg) |
+| `abai-village-gaetbae.webp` | Mobius6 | CC BY-SA 4.0 | [Gaetbae 20221209 003.jpg](https://commons.wikimedia.org/wiki/File:Gaetbae_20221209_003.jpg) |
+| `sokcho-central-market.webp` | Bernard Gagnon | CC0 | [Sokcho Central Market 02.jpg](https://commons.wikimedia.org/wiki/File:Sokcho_Central_Market_02.jpg) |
+| `yeonggeumjeong-pavilion.webp` | Mobius6 | CC BY-SA 4.0 | [Yeonggeumjeong 20221209 010.jpg](https://commons.wikimedia.org/wiki/File:Yeonggeumjeong_20221209_010.jpg) |
+| `sokcho-beach.webp` | Dr. Thomas Liptak | CC BY-SA 4.0 | [Sokcho, Sokcho Beach.jpg](https://commons.wikimedia.org/wiki/File:Sokcho,_Sokcho_Beach.jpg) |
