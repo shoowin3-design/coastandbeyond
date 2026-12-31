@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korail-pass-korea-train-booking-guide.html',
+      category: 'transport',
+      categoryLabel: 'Getting Around',
+      kicker: 'Korea by train · Korail Pass 2026–27',
+      title: 'Korail Pass & Korea Train Booking Guide (2026–2027): Is the Rail Pass Worth It, KTX vs SRT Rules, Reservations & Luggage',
+      shortTitle: 'Korail Pass & Korea train booking guide',
+      excerpt: 'A 2026–27 guide to Korea\u2019s trains and the KORAIL Pass — the four select passes and their prices, a route-by-route break-even against current KTX fares, how to reserve seats, the KTX\u2013SRT merger rules, booking from abroad, refund and change fees, luggage, and the fines for riding without a ticket.',
+      image: 'images/ktx-sancheon-120000-cover.webp',
+      imageAlt: 'A white and purple KTX-Sancheon high-speed train curving along tracks beside a platform under overhead catenary wires',
+      date: '2026-12-31T13:00:00+09:00',
+      displayDate: '31 December 2026',
+      readTime: '26 min read'
+    },
+    {
       slug: 'sokcho-seoraksan-2-day-itinerary.html',
       category: 'itineraries',
       categoryLabel: 'Itineraries',

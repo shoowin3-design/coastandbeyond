@@ -1,6 +1,6 @@
 # Image sources — Coast & Beyond
 
-The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 86 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, CC BY 2.0 KR, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
+The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 96 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, CC BY 2.0 KR, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
 
 | File | Photographer | Licence | Source |
 | --- | --- | --- | --- |
@@ -91,3 +91,13 @@ The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). Al
 | `sokcho-central-market.webp` | Bernard Gagnon | CC0 | [Sokcho Central Market 02.jpg](https://commons.wikimedia.org/wiki/File:Sokcho_Central_Market_02.jpg) |
 | `yeonggeumjeong-pavilion.webp` | Mobius6 | CC BY-SA 4.0 | [Yeonggeumjeong 20221209 010.jpg](https://commons.wikimedia.org/wiki/File:Yeonggeumjeong_20221209_010.jpg) |
 | `sokcho-beach.webp` | Dr. Thomas Liptak | CC BY-SA 4.0 | [Sokcho, Sokcho Beach.jpg](https://commons.wikimedia.org/wiki/File:Sokcho,_Sokcho_Beach.jpg) |
+| `ktx-sancheon-120000-cover.webp` | Minseong Kim | CC BY-SA 4.0 | [KTX-Sancheon 120000 Series.jpg](https://commons.wikimedia.org/wiki/File:KTX-Sancheon_120000_Series.jpg) |
+| `srt-livery-ktx-sancheon-daejeon.webp` | Takeshi Aida from Hong Kong, Hong Kong | CC BY-SA 2.0 | [SRT KTX-Sancheon, Daejeon Station (20240405b) (54219625467).jpg](https://commons.wikimedia.org/wiki/File:SRT_KTX-Sancheon,_Daejeon_Station_(20240405b)_(54219625467).jpg) |
+| `seoul-station-concourse.webp` | Minseong Kim | CC BY-SA 4.0 | [Seoul Station Concourse.jpg](https://commons.wikimedia.org/wiki/File:Seoul_Station_Concourse.jpg) |
+| `ktx-standard-class-interior.webp` | Minseong Kim | CC BY-SA 4.0 | [KTX-I Interior(2nd Class).jpg](https://commons.wikimedia.org/wiki/File:KTX-I_Interior(2nd_Class).jpg) |
+| `ktx-cheongnyong-standard-interior.webp` | 생각하는 나무 | CC BY-SA 4.0 | [KTX-Cheongnyong Standard Class(2024.05.01).jpg](https://commons.wikimedia.org/wiki/File:KTX-Cheongnyong_Standard_Class(2024.05.01).jpg) |
+| `ktx-eum-standard-interior.webp` | 생각하는 나무 | CC BY-SA 4.0 | [KTX-EUM Standard Class(2021.01.26).jpg](https://commons.wikimedia.org/wiki/File:KTX-EUM_Standard_Class(2021.01.26).jpg) |
+| `itx-maeum-seoul-station.webp` | Diganagata | CC BY-SA 4.0 | [ITX Maum in Seoul Station (2026).jpg](https://commons.wikimedia.org/wiki/File:ITX_Maum_in_Seoul_Station_(2026).jpg) |
+| `suseo-station-hall.webp` | Minseong Kim | CC BY-SA 4.0 | [Suseo SRT Station hall.jpg](https://commons.wikimedia.org/wiki/File:Suseo_SRT_Station_hall.jpg) |
+| `ktx-cheongryong-solo.webp` | 블루라인 | CC BY 3.0 | [KTX-청룡 단독 편성.jpg](https://commons.wikimedia.org/wiki/File:KTX-%EC%B2%AD%EB%A3%A1_%EB%8B%A8%EB%8F%85_%ED%8E%B8%EC%84%B1.jpg) |
+| `ktx-sancheon-daejeon.webp` | Takeshi Aida from Hong Kong, Hong Kong | CC BY-SA 2.0 | [Korail KTX-Sancheon, Daejeon Station (20240405b) (54220769524).jpg](https://commons.wikimedia.org/wiki/File:Korail_KTX-Sancheon,_Daejeon_Station_(20240405b)_(54220769524).jpg) |
