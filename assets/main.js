@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'tongyeong-geoje-south-coast-guide.html',
+      category: 'coast',
+      categoryLabel: 'Coast & Islands',
+      kicker: 'Tongyeong & Geoje · South coast',
+      title: 'Tongyeong & Geoje South Coast Guide: Cable Car, Dongpirang, Windy Hill, Haegeumgang, Oedo & Buses from Seoul',
+      shortTitle: 'Tongyeong & Geoje: cable car, Windy Hill & Oedo',
+      excerpt: 'A 2027 guide to Tongyeong and Geoje on Korea\u2019s south coast — express bus times and fares from Seoul and Busan, buses 141 and 55, the Tongyeong cable car and Dpirang, Dongpirang village, Jungang market, chungmu gimbap and winter oysters, and Geoje\u2019s Windy Hill, Haegeumgang and Oedo Botania.',
+      image: 'images/tongyeong-cable-car-hallyeo.webp',
+      imageAlt: 'Gondola cabins of the Tongyeong cable car gliding over a densely wooded hillside on the way up Mireuksan',
+      date: '2027-01-01T13:00:00+09:00',
+      displayDate: '1 January 2027',
+      readTime: '27 min read'
+    },
+    {
       slug: 'korail-pass-korea-train-booking-guide.html',
       category: 'transport',
       categoryLabel: 'Getting Around',
@@ -235,7 +249,7 @@
   });
   document.querySelectorAll('[data-guide-count]').forEach(function (el) {
     var n = SITE_ARTICLES.length;
-    var words = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
+    var words = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen'];
     el.textContent = n < words.length ? words[n] : String(n);
   });
 

@@ -6,7 +6,7 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 - CC BY-SA images are used unmodified apart from resizing/re-encoding to WebP; the adapted files remain under the same CC BY-SA licence.
 - Captions on every page carry a short form of the credit (photographer / Wikimedia Commons, licence). This file is the full record.
-- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju), 26 December 2026 for article 5 (Jeonju), 27 December 2026 for article 6 (Seoul–Busan transport), 28 December 2026 for article 7 (Yeosu & the south coast) 29 December 2026 for article 8 (Andong & Hahoe) 30 December 2026 for article 9 (Sokcho & Seoraksan) and 31 December 2026 for article 10 (Korail Pass & Korea train booking).
+- Compiled 24 December 2026; updated 25 December 2026 for article 4 (Gyeongju), 26 December 2026 for article 5 (Jeonju), 27 December 2026 for article 6 (Seoul–Busan transport), 28 December 2026 for article 7 (Yeosu & the south coast) 29 December 2026 for article 8 (Andong & Hahoe) 30 December 2026 for article 9 (Sokcho & Seoraksan) 31 December 2026 for article 10 (Korail Pass & Korea train booking) and 1 January 2027 for article 11 (Tongyeong & Geoje).
 
 | File | Dimensions | Size | Photographer / author | Source page | Licence | Used on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -109,9 +109,25 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 | `ktx-cheongryong-solo.webp` | 1500 × 1125 | 256 KB | 블루라인 | [KTX-청룡 단독 편성.jpg](https://commons.wikimedia.org/wiki/File:KTX-%EC%B2%AD%EB%A3%A1_%EB%8B%A8%EB%8F%85_%ED%8E%B8%EC%84%B1.jpg) | CC BY 3.0 | Korail guide — Booking single tickets |
 | `ktx-sancheon-daejeon.webp` | 1500 × 1000 | 313 KB | Takeshi Aida from Hong Kong, Hong Kong | [Korail KTX-Sancheon, Daejeon Station (20240405b) (54220769524).jpg](https://commons.wikimedia.org/wiki/File:Korail_KTX-Sancheon,_Daejeon_Station_(20240405b)_(54220769524).jpg) | CC BY-SA 2.0 | Korail guide — Is the pass worth it? The break-even |
 
+| `tongyeong-cable-car-hallyeo.webp` | 1600 × 1067 | 313 KB | Junho Jung | [Korea-Tongyeong-Hallyeo Waterway Observation Cable Car-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Tongyeong-Hallyeo_Waterway_Observation_Cable_Car-01.jpg) | CC BY-SA 3.0 | Homepage card · Tongyeong & Geoje guide cover |
+| `busan-geoje-bridge.webp` | 1600 × 1200 | 266 KB | RonanHoogmoed | [Busan–Geoje Bridge 2022-10-10.jpg](https://commons.wikimedia.org/wiki/File:Busan%E2%80%93Geoje_Bridge_2022-10-10.jpg) | CC BY-SA 4.0 | Tongyeong & Geoje guide — Getting there (Geoga Bridge) |
+| `tongyeong-live-fish-market.webp` | 1600 × 1067 | 348 KB | Junho Jung | [Korea-Tongyeong-Jungang Live Fish Market-03.jpg](https://commons.wikimedia.org/wiki/File:Korea-Tongyeong-Jungang_Live_Fish_Market-03.jpg) | CC BY-SA 3.0 | Tongyeong & Geoje guide — Tongyeong old harbour & market |
+| `chungmu-gimbap.webp` | 1600 × 1067 | 112 KB | Junho Jung | [Korea-Tongyeong food-Chungmu gimbap-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Tongyeong_food-Chungmu_gimbap-01.jpg) | CC BY 3.0 | Tongyeong & Geoje guide — chungmu gimbap |
+| `dongpirang-mural-village.webp` | 1600 × 1067 | 468 KB | Mobius6 | [Dongpirang Village 20190511 01.jpg](https://commons.wikimedia.org/wiki/File:Dongpirang_Village_20190511_01.jpg) | CC BY-SA 4.0 | Tongyeong & Geoje guide — Dongpirang mural village |
+| `dongporu-pavilion.webp` | 1600 × 1067 | 437 KB | Mobius6 | [Dongporu of Dongpirang Village 20190511 01.jpg](https://commons.wikimedia.org/wiki/File:Dongporu_of_Dongpirang_Village_20190511_01.jpg) | CC BY-SA 4.0 | Tongyeong & Geoje guide — Dongporu pavilion |
+| `tongyeong-cable-car-turtle-ship.webp` | 1600 × 1074 | 252 KB | Asfreeas | [Tongyeong CableCar Turtleship.jpg](https://commons.wikimedia.org/wiki/File:Tongyeong_CableCar_Turtleship.jpg) | CC BY-SA 3.0 | Tongyeong & Geoje guide — Getting around (cable car station) |
+| `yi-sunsin-park.webp` | 1600 × 1200 | 277 KB | Grampus | [Yi Sun-Sin Park 01.JPG](https://commons.wikimedia.org/wiki/File:Yi_Sun-Sin_Park_01.JPG) | CC BY-SA 4.0 | Tongyeong & Geoje guide — Yi Sun-sin Park |
+| `geoje-windy-hill.webp` | 1600 × 960 | 225 KB | Choi2451 | [Hill of Wind in Geoje-si, S.Korea overlooking South Sea..jpg](https://commons.wikimedia.org/wiki/File:Hill_of_Wind_in_Geoje-si,_S.Korea_overlooking_South_Sea..jpg) | CC BY-SA 4.0 | Tongyeong & Geoje guide — Windy Hill |
+| `geoje-dojangpo-harbour.webp` | 1600 × 901 | 413 KB | Korail2012 | [%EA%B1%B0%EC%A0%9C%EC%8B%9C %EB%8F%84%EC%9E%A5%ED%8F%AC%ED%95%AD.JPG](https://commons.wikimedia.org/wiki/File:%EA%B1%B0%EC%A0%9C%EC%8B%9C_%EB%8F%84%EC%9E%A5%ED%8F%AC%ED%95%AD.JPG) | CC BY-SA 3.0 | Tongyeong & Geoje guide — Dojangpo harbour |
+| `geoje-haegeumgang.webp` | 1600 × 1200 | 396 KB | Paul Evans (Snave, Wikivoyage) | [Geoje Haegeumgang.JPG](https://commons.wikimedia.org/wiki/File:Geoje_Haegeumgang.JPG) | Public domain | Tongyeong & Geoje guide — Haegeumgang |
+| `geoje-oedo-botania.webp` | 1600 × 1010 | 402 KB | Korea.net / Korean Culture and Information Service (Jeon Han) | [KOCIS Korea Oedo Botania 31 (10016920184).jpg](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Oedo_Botania_31_(10016920184).jpg) | CC BY-SA 2.0 | Tongyeong & Geoje guide — Oedo Botania |
+| `geoje-pow-camp.webp` | 1600 × 1074 | 328 KB | Kang Byeong Kee | [Geoje-POW Camp Entrance Gate.jpg](https://commons.wikimedia.org/wiki/File:Geoje-POW_Camp_Entrance_Gate.jpg) | CC BY-SA 3.0 | Tongyeong & Geoje guide — Geoje POW Camp Historic Park |
+| `geoje-oyster-cuisine.webp` | 1600 × 1074 | 241 KB | Kang Byeong Kee | [Geoje Food OysterCuisine.jpg](https://commons.wikimedia.org/wiki/File:Geoje_Food_OysterCuisine.jpg) | CC BY 3.0 | Tongyeong & Geoje guide — Geoje oyster cuisine |
+
 ## Licence links
 
 - CC0 1.0 Universal — https://creativecommons.org/publicdomain/zero/1.0/
+- Public domain — https://creativecommons.org/publicdomain/mark/1.0/
 - CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
 - CC BY 2.0 KR — https://creativecommons.org/licenses/by/2.0/kr/
 - CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
@@ -123,14 +139,15 @@ Licences are commercial-use-friendly: CC0 / public domain (no attribution requir
 
 ## Summary by licence
 
-- CC BY-SA 4.0: 48 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral, ktx-cheongryong-seoul-station, busan-central-bus-terminal, gimpo-airport-domestic-terminal, gimhae-airport-departure-hall, gimhae-light-rail-airport, odongdo-camellia-train, yeosu-maritime-cable-car, dolsan-bridge-yeosu, hahoe-village-hanok-lane, byeongsan-seowon-aerial, byeongsan-seowon-mandaeru, dosan-seowon, ulsanbawi-rock, seoraksan-cable-car, biseondae-rocks, abai-village-gaetbae, yeonggeumjeong-pavilion, sokcho-beach, ktx-sancheon-120000-cover, seoul-station-concourse, ktx-standard-class-interior, ktx-cheongnyong-standard-interior, ktx-eum-standard-interior, itx-maeum-seoul-station, suseo-station-hall.
+- CC BY-SA 4.0: 53 image(s) — haeundae-beach-lct, haedong-yonggungsa-gate, busan-station-sign, gamcheon-village-colour, gwangalli-beach-day, beomeosa-temple, hyeopjae-beach, jeju-stone-wall-house, jeju-olle-trail, gyeongpo-beach-gangneung, gyeongpodae-pavilion, ojukheon-gangneung, jumunjin-fish-market, bulguksa-temple-gate, cheomseongdae-observatory, donggung-wolji-night, daereungwon-tumuli-sunset, woljeonggyo-bridge-night, hwangnidan-gil-street, gyeongju-national-museum, gyeonggijeon-gate, gyeonggijeon-taejo-shrine, jeondong-cathedral, ktx-cheongryong-seoul-station, busan-central-bus-terminal, gimpo-airport-domestic-terminal, gimhae-airport-departure-hall, gimhae-light-rail-airport, odongdo-camellia-train, yeosu-maritime-cable-car, dolsan-bridge-yeosu, hahoe-village-hanok-lane, byeongsan-seowon-aerial, byeongsan-seowon-mandaeru, dosan-seowon, ulsanbawi-rock, seoraksan-cable-car, biseondae-rocks, abai-village-gaetbae, yeonggeumjeong-pavilion, sokcho-beach, ktx-sancheon-120000-cover, seoul-station-concourse, ktx-standard-class-interior, ktx-cheongnyong-standard-interior, ktx-eum-standard-interior, itx-maeum-seoul-station, suseo-station-hall, busan-geoje-bridge, dongpirang-mural-village, dongporu-pavilion, yi-sunsin-park, geoje-windy-hill.
 - CC BY 4.0: 7 image(s) — jagalchi-market-interior, jeju-city-tour-bus, hallasan-baengnokdam, seogwipo-harbour, yongmeori-haenyeo, jeonju-hyanggyo-daeseongjeon, sokcho-express-bus-terminal.
 - CC0: 16 image(s) — gwangalli-bridge-night, oryukdo-skywalk, hamdeok-beach, jusangjeolli-cliff, jeongdongjin-station, jeonju-hanok-village-rooftops, omokdae-night, ktx-suseo-platform, suncheon-bay-wetland, hahoe-village-buyongdae, hahoe-mask-dance, hahoe-mask-yangban, woryeonggyo-bridge, ktx-eum-cheongnyangni, sinheungsa-temple, sokcho-central-market.
 - CC BY 2.0: 4 image(s) — haedong-yonggungsa-seaside, haeundae-beach-umbrellas, jeju-sea-stack, yeosu-night-harbour.
 - CC BY 2.0 KR: 1 image(s) — ktx-yeosu-expo-station.
-- CC BY 3.0: 2 image(s) — busan-metro-platform, ktx-cheongryong-solo.
-- CC BY-SA 2.0: 7 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu, jeonju-bibimbap-kongnamul-guk, hyangiram-temple-cliff, andong-jjimdak, srt-livery-ktx-sancheon-daejeon, ktx-sancheon-daejeon.
-- CC BY-SA 3.0: 8 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung, nambu-market-youth-mall, srt-suseo-station, yeosu-gejang-baekban, gwongeumseong-ridge, heundeulbawi-rock.
+- CC BY 3.0: 4 image(s) — busan-metro-platform, ktx-cheongryong-solo, chungmu-gimbap, geoje-oyster-cuisine.
+- CC BY-SA 2.0: 8 image(s) — seongsan-ilchulbong-aerial, chodang-sundubu, jeonju-bibimbap-kongnamul-guk, hyangiram-temple-cliff, andong-jjimdak, srt-livery-ktx-sancheon-daejeon, ktx-sancheon-daejeon, geoje-oedo-botania.
+- CC BY-SA 3.0: 13 image(s) — ktx-busan-station, ktx-eum-jeongdongjin-station, anmok-beach-gangneung, nambu-market-youth-mall, srt-suseo-station, yeosu-gejang-baekban, gwongeumseong-ridge, heundeulbawi-rock, tongyeong-cable-car-hallyeo, tongyeong-live-fish-market, tongyeong-cable-car-turtle-ship, geoje-dojangpo-harbour, geoje-pow-camp.
 - KOGL Type 1: 3 image(s) — jeju-city-bus, seokguram-buddha, seoul-express-bus-terminal.
+- Public domain: 1 image(s) — geoje-haegeumgang.
 
 > Note: the counts above are a convenience summary — the table is authoritative.
