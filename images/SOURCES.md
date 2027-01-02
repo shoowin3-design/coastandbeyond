@@ -1,6 +1,6 @@
 # Image sources — Coast & Beyond
 
-The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 110 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, CC BY 2.0 KR, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
+The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). All 128 photographs are real, commercially usable photos from Wikimedia Commons (CC0, CC BY, CC BY-SA, CC BY 2.0 KR, and KOGL Type 1 photos from the Korea Tourism Organization, Jeju provincial government and Cultural Heritage Administration). No AI imagery, no watermarks, no close-up faces.
 
 | File | Photographer | Licence | Source |
 | --- | --- | --- | --- |
@@ -115,3 +115,21 @@ The full credit record lives at [`../ASSET_CREDITS.md`](../ASSET_CREDITS.md). Al
 | `geoje-oedo-botania.webp` | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 | [KOCIS_Korea_Oedo_Botania_31_(10016920184).jpg](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Oedo_Botania_31_(10016920184).jpg) |
 | `geoje-pow-camp.webp` | Kang Byeong Kee | CC BY-SA 3.0 | [Geoje-POW_Camp_Entrance_Gate.jpg](https://commons.wikimedia.org/wiki/File:Geoje-POW_Camp_Entrance_Gate.jpg) |
 | `geoje-oyster-cuisine.webp` | Kang Byeong Kee | CC BY 3.0 | [Geoje_Food_OysterCuisine.jpg](https://commons.wikimedia.org/wiki/File:Geoje_Food_OysterCuisine.jpg) |
+| `suwon-hwaseong-yongyeon.webp` | Bernard Gagnon | CC0 | [File:Hwaseong Fortress 02.jpg](https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress_02.jpg) |
+| `suwon-janganmun-gate.webp` | Lance Vanlewen | CC BY-SA 4.0 | [File:Hwaseong Fortress, Suwon, Gyeonggi-do, Republic of Korea.jpg](https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress,_Suwon,_Gyeonggi-do,_Republic_of_Korea.jpg) |
+| `suwon-hwaseong-wall-walkway.webp` | Bernard Gagnon | CC0 | [File:Hwaseong Fortress 01.jpg](https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress_01.jpg) |
+| `suwon-hwahongmun-water-gate.webp` | Mobius6 | CC BY-SA 4.0 | [File:Hwahongmun 20240929 001.jpg](https://commons.wikimedia.org/wiki/File:Hwahongmun_20240929_001.jpg) |
+| `suwon-banghwasuryujeong-pavilion.webp` | Clément Chevallier | CC BY-SA 4.0 | [File:Banghwasuryujeong.jpg](https://commons.wikimedia.org/wiki/File:Banghwasuryujeong.jpg) |
+| `suwon-haenggung-sinpungnu.webp` | Adil | CC BY-SA 4.0 | [File:Hwaseong Haenggung Palace.jpg](https://commons.wikimedia.org/wiki/File:Hwaseong_Haenggung_Palace.jpg) |
+| `suwon-haenggung-rooftops.webp` | Tungdangthanh | CC BY-SA 4.0 | [File:행궁 Hwaseong Haenggung 2.jpg](https://commons.wikimedia.org/wiki/File:%ED%96%89%EA%B6%81_Hwaseong_Haenggung_2.jpg) |
+| `suwon-nangnamheon.webp` | Mobius6 | CC BY-SA 4.0 | [File:Nangnamheon 20240929 001.jpg](https://commons.wikimedia.org/wiki/File:Nangnamheon_20240929_001.jpg) |
+| `suwon-hwaryeongjeon.webp` | Mobius6 | CC BY-SA 4.0 | [File:Hwaryeongjeon 20240929 001.jpg](https://commons.wikimedia.org/wiki/File:Hwaryeongjeon_20240929_001.jpg) |
+| `suwon-yeonmudae.webp` | Fckmarcsaar | CC BY-SA 4.0 | [File:Yeonmudae.jpg](https://commons.wikimedia.org/wiki/File:Yeonmudae.jpg) |
+| `suwon-musaye-24gi.webp` | Korea.net / Korean Culture and Information Service | CC BY-SA 2.0 | [File:KOCIS Martial artists perform at Suwon Haenggung Palace (5432607381).jpg](https://commons.wikimedia.org/wiki/File:KOCIS_Martial_artists_perform_at_Suwon_Haenggung_Palace_(5432607381).jpg) |
+| `suwon-seojangdae-night.webp` | Rtflakfizer | CC BY-SA 4.0 | [File:Hwaseong Pavilion atop Paldalsan at night, Suwon.jpg](https://commons.wikimedia.org/wiki/File:Hwaseong_Pavilion_atop_Paldalsan_at_night,_Suwon.jpg) |
+| `suwon-paldalmun-gate.webp` | De-Shao Liu (Terry850324) | CC BY-SA 4.0 | [File:水原華城-八達門-Paldalmun-2018-08-31-front.jpg](https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E5%8E%9F%E8%8F%AF%E5%9F%8E-%E5%85%AB%E9%81%94%E9%96%80-Paldalmun-2018-08-31-front.jpg) |
+| `suwon-chicken-street.webp` | LR0725 | CC BY-SA 4.0 | [File:Suwon Chicken.jpg](https://commons.wikimedia.org/wiki/File:Suwon_Chicken.jpg) |
+| `suwon-tongdak.webp` | Kjoonlee | CC BY-SA 4.0 | [File:Old-style Korean fried chicken.jpg](https://commons.wikimedia.org/wiki/File:Old-style_Korean_fried_chicken.jpg) |
+| `suwon-galbi-grill.webp` | SauceSupreme | CC BY 2.0 | [File:Korean BBQ-Galbi-01.jpg](https://commons.wikimedia.org/wiki/File:Korean_BBQ-Galbi-01.jpg) |
+| `suwon-hwaseong-museum.webp` | Mobius6 | CC BY-SA 4.0 | [File:Suwon Hwaseong Museum 20240929 001.jpg](https://commons.wikimedia.org/wiki/File:Suwon_Hwaseong_Museum_20240929_001.jpg) |
+| `suwon-station.webp` | Minseong Kim | CC BY-SA 4.0 | [File:Suwon Station.jpg](https://commons.wikimedia.org/wiki/File:Suwon_Station.jpg) |

@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'suwon-hwaseong-fortress-guide.html',
+      category: 'culture',
+      categoryLabel: 'Culture & Food',
+      kicker: 'Suwon · Hwaseong Fortress & wanggalbi',
+      title: 'Suwon Hwaseong Fortress Guide: Ramparts, Hwaseong Haenggung, Flying Suwon, Wanggalbi & Chicken Street from Seoul',
+      shortTitle: 'Suwon Hwaseong: fortress, palace & chicken street',
+      excerpt: 'A 2027 guide to Suwon Hwaseong Fortress from Seoul — Line 1, ITX and KTX fares and times, Hwaseong Haenggung tickets and hours, the 5.74 km wall walk, Hwahongmun and Banghwasuryujeong, the Hwaseong Trolley, archery and Flying Suwon, Suwon wanggalbi and the chicken street.',
+      image: 'images/suwon-hwaseong-yongyeon.webp',
+      imageAlt: 'View from the Banghwasuryujeong pavilion over Yongyeon pond and the rooftops of Suwon, with the fortress wall and city beyond',
+      date: '2027-01-02T13:00:00+09:00',
+      displayDate: '2 January 2027',
+      readTime: '26 min read'
+    },
+    {
       slug: 'tongyeong-geoje-south-coast-guide.html',
       category: 'coast',
       categoryLabel: 'Coast & Islands',
